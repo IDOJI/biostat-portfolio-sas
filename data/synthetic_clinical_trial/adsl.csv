@@ -1,0 +1,13 @@
+subject_id,arm,sex,age,bmi,baseline_sbp,baseline_hba1c,site
+S001,Control,F,67,28.4,148,8.1,A
+S002,Treatment,M,58,31.2,142,7.8,A
+S003,Treatment,F,49,26.7,136,7.5,B
+S004,Control,M,72,29.9,155,8.5,B
+S005,Treatment,F,63,27.5,144,8.0,C
+S006,Control,F,54,33.1,139,7.6,C
+S007,Treatment,M,45,25.4,132,7.3,A
+S008,Control,M,61,30.8,151,8.4,B
+S009,Treatment,F,70,29.1,146,8.2,C
+S010,Control,F,52,24.8,137,7.7,A
+S011,Treatment,M,66,32.0,149,8.3,B
+S012,Control,M,57,27.2,143,7.9,C

@@ -15,12 +15,23 @@ This repository collects reproducible SAS analysis examples for biostatistics, i
 ## Repository Structure
 
 ```text
-programs/        SAS program files
+programs/        SAS program files organized by analysis type
 results/         Output tables, figures, logs, and exported results
 interpretation/  Written interpretation and portfolio notes
-data/            Data dictionaries, synthetic data, or documented input references
-docs/            Supporting documentation
+data/            Synthetic datasets and data documentation
+docs/            Supporting documentation and analysis catalog
 ```
+
+## Analysis Areas
+
+- Data handling and analysis-ready dataset creation
+- Descriptive baseline tables
+- Linear and logistic regression
+- Classification and ROC assessment
+- Kaplan-Meier and Cox survival analysis
+- Sample size and power calculation
+- Longitudinal repeated-measures models
+- Missing data profiling and multiple imputation
 
 ## Suggested Workflow
 

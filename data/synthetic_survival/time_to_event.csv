@@ -1,0 +1,16 @@
+subject_id,arm,age,stage,time_months,event
+T001,Control,67,II,8,1
+T002,Treatment,58,II,14,1
+T003,Treatment,49,I,24,0
+T004,Control,72,III,6,1
+T005,Treatment,63,II,18,1
+T006,Control,54,I,20,0
+T007,Treatment,45,I,24,0
+T008,Control,61,III,9,1
+T009,Treatment,70,III,13,1
+T010,Control,52,II,15,1
+T011,Treatment,66,II,21,0
+T012,Control,57,I,24,0
+T013,Treatment,60,III,16,1
+T014,Control,69,III,7,1
+T015,Treatment,55,I,24,0
