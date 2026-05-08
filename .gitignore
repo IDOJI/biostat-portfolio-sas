@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# SAS generated files
+*.log
+*.lst
+*.sas7bdat
+*.sas7bvew
+*.sas7bcat
+*.sas7bitm
+*.sas7baud
+*.sas7bndx
+*.sas7bmdb
+*.sas7bpgm
+*.sas7butl
+*.spds9
+*.sas~
+
+# Common output scratch files
+tmp/
+temp/
+.cache/
+
+# Keep exported portfolio-ready results, but ignore accidental local workbooks
+~$*
