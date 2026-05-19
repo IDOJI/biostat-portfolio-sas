@@ -21,5 +21,9 @@ tmp/
 temp/
 .cache/
 
+# Private or restricted analysis inputs
+Projects/**/data/private/
+Projects/**/data/raw_private/
+
 # Keep exported portfolio-ready results, but ignore accidental local workbooks
 ~$*

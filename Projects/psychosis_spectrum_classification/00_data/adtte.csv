@@ -1,0 +1,181 @@
+"USUBJID","GROUP","TIME","CNSR","EVENT","EVENTDESC","AGE","SEX","HAND","SITE","ILLDUR","BASE_CPZ","BASE_HIPPO_TOT"
+"LBV-091","FEP",1.36,0,1,"Relapse or transition",32.1,"Female","Right","Site C",1.89,329,7389
+"LBV-092","FEP",12,1,0,"Censored",34.3,"Female","Mixed","Site B",0.49,350,7413.8
+"LBV-093","FEP",12,1,0,"Censored",18,"Male","Mixed","Site A",1.13,275,7709.8
+"LBV-094","FEP",12,1,0,"Censored",26.4,"Male","Right","Site C",1.88,172,7431
+"LBV-095","FEP",12,1,0,"Censored",33.6,"Female","Right","Site B",0.89,312,7709.7
+"LBV-096","FEP",12,1,0,"Censored",38.2,"Female","Left","Site C",0.8,353,7011.8
+"LBV-097","FEP",0.12,0,1,"Relapse or transition",34.3,"Male","Right","Site C",0.35,307,7689.2
+"LBV-098","FEP",12,1,0,"Censored",23.8,"Male","Right","Site C",0.66,358,7677.6
+"LBV-099","FEP",12,1,0,"Censored",18,"Male","Right","Site C",0.76,125,7618.4
+"LBV-100","FEP",3.26,0,1,"Relapse or transition",18,"Female","Right","Site B",0.44,193,7403.5
+"LBV-101","FEP",12,1,0,"Censored",23.4,"Male","Right","Site B",1.35,296,8074.8
+"LBV-102","FEP",12,1,0,"Censored",24.2,"Female","Right","Site C",1.13,269,7508.3
+"LBV-103","FEP",12,1,0,"Censored",22.2,"Male","Right","Site A",1.92,292,7996.4
+"LBV-104","FEP",0.09,0,1,"Relapse or transition",21.8,"Female","Right","Site A",0.4,249,7265.5
+"LBV-105","FEP",12,1,0,"Censored",23.4,"Female","Left","Site B",0.74,167,6711.7
+"LBV-106","FEP",4.75,0,1,"Relapse or transition",18.5,"Female","Right","Site B",0.67,162,7413
+"LBV-107","FEP",12,1,0,"Censored",33.4,"Female","Left","Site A",0.8,428,6983
+"LBV-108","FEP",12,1,0,"Censored",18.2,"Male","Right","Site A",0.64,184,7443.7
+"LBV-109","FEP",6.78,0,1,"Relapse or transition",26.6,"Female","Right","Site A",1.77,256,7683.8
+"LBV-110","FEP",12,1,0,"Censored",28.9,"Male","Right","Site C",0.9,50,7483.1
+"LBV-111","FEP",10.35,0,1,"Relapse or transition",23.7,"Female","Right","Site A",1.29,414,7284.3
+"LBV-112","FEP",12,1,0,"Censored",32.6,"Male","Right","Site A",1.96,264,7991.5
+"LBV-113","FEP",5.58,0,1,"Relapse or transition",20.6,"Male","Right","Site C",0.63,187,7497.8
+"LBV-114","FEP",12,1,0,"Censored",19.1,"Male","Mixed","Site A",1.43,291,7986.8
+"LBV-115","FEP",9.43,0,1,"Relapse or transition",30.5,"Female","Right","Site B",1.45,260,7197.8
+"LBV-116","FEP",12,1,0,"Censored",34.3,"Male","Right","Site C",0.45,428,7372.7
+"LBV-117","FEP",5.23,0,1,"Relapse or transition",29.2,"Male","Right","Site A",0.37,218,7166.1
+"LBV-118","FEP",2.9,0,1,"Relapse or transition",31.8,"Male","Right","Site C",1.16,307,7114.2
+"LBV-119","FEP",12,1,0,"Censored",22.8,"Female","Right","Site B",1.7,116,7335.5
+"LBV-120","FEP",12,1,0,"Censored",25.3,"Male","Right","Site C",0.96,319,7594.8
+"LBV-121","FEP",12,1,0,"Censored",30.9,"Male","Right","Site C",1.66,357,7496.8
+"LBV-122","FEP",1.7,0,1,"Relapse or transition",22.5,"Male","Left","Site B",0.88,313,7697.9
+"LBV-123","FEP",12,1,0,"Censored",18,"Female","Right","Site A",1.85,115,7221.8
+"LBV-124","FEP",12,1,0,"Censored",31.8,"Male","Mixed","Site A",1.81,269,7774
+"LBV-125","FEP",5.43,0,1,"Relapse or transition",24,"Female","Right","Site A",0.27,236,7299.2
+"LBV-126","FEP",12,1,0,"Censored",30.1,"Male","Right","Site A",0.23,123,7677.2
+"LBV-127","FEP",6.34,0,1,"Relapse or transition",39.3,"Female","Left","Site C",1.06,115,7119.5
+"LBV-128","FEP",12,1,0,"Censored",34.2,"Male","Right","Site B",1.01,180,7657.4
+"LBV-129","FEP",12,1,0,"Censored",26.6,"Female","Right","Site A",0.41,367,7137.2
+"LBV-130","FEP",12,1,0,"Censored",33.3,"Male","Right","Site A",1.11,347,7656.8
+"LBV-131","FEP",3.97,0,1,"Relapse or transition",40.5,"Female","Right","Site B",0.89,171,7289.8
+"LBV-132","FEP",11.11,0,1,"Relapse or transition",31.6,"Female","Right","Site A",0.91,327,7368.9
+"LBV-133","FEP",12,1,0,"Censored",34.2,"Male","Right","Site B",0.88,171,7934.3
+"LBV-134","FEP",12,1,0,"Censored",31.3,"Male","Right","Site B",1.85,246,7356
+"LBV-135","FEP",12,1,0,"Censored",42.6,"Female","Right","Site A",0.53,50,7395.2
+"LBV-136","FEP",12,1,0,"Censored",32.9,"Male","Left","Site C",0.75,267,7290.9
+"LBV-137","FEP",12,1,0,"Censored",23.8,"Male","Right","Site B",0.86,326,7782.2
+"LBV-138","FEP",2.43,0,1,"Relapse or transition",39.4,"Male","Right","Site C",0.47,234,7690.9
+"LBV-139","FEP",12,1,0,"Censored",23.5,"Male","Right","Site A",0.52,196,7388.1
+"LBV-140","FEP",12,1,0,"Censored",35.6,"Female","Left","Site B",0.42,114,7939.3
+"LBV-141","FEP",12,1,0,"Censored",21.3,"Female","Right","Site A",0.4,281,7306.1
+"LBV-142","FEP",5.82,0,1,"Relapse or transition",37.2,"Male","Right","Site C",0.2,322,7536.6
+"LBV-143","FEP",3.55,0,1,"Relapse or transition",29.5,"Female","Right","Site C",0.15,226,6956.2
+"LBV-144","FEP",12,1,0,"Censored",31.1,"Male","Right","Site C",0.28,291,7380.3
+"LBV-145","FEP",12,1,0,"Censored",18,"Male","Right","Site C",1.27,290,7871.7
+"LBV-146","FEP",12,1,0,"Censored",28.1,"Female","Right","Site A",1.17,361,7317.1
+"LBV-147","FEP",12,1,0,"Censored",30.2,"Male","Mixed","Site C",0.44,200,7725.4
+"LBV-148","FEP",12,1,0,"Censored",22.7,"Male","Mixed","Site C",0.95,192,7909
+"LBV-149","FEP",12,1,0,"Censored",25.9,"Male","Right","Site B",1.12,264,7614.8
+"LBV-150","FEP",12,1,0,"Censored",20.3,"Female","Left","Site C",0.33,330,6762.7
+"LBV-151","FEP",12,1,0,"Censored",19.8,"Male","Right","Site B",1.94,389,7561.2
+"LBV-152","FEP",12,1,0,"Censored",25.9,"Female","Right","Site A",0.34,178,7439.3
+"LBV-153","FEP",12,1,0,"Censored",22.2,"Male","Mixed","Site A",0.36,241,8201.3
+"LBV-154","FEP",12,1,0,"Censored",31.4,"Male","Right","Site A",1.04,367,7524.6
+"LBV-155","FEP",12,1,0,"Censored",18,"Male","Right","Site B",1.48,192,7498.1
+"LBV-156","FEP",12,1,0,"Censored",32.4,"Female","Right","Site B",1.46,147,7613.9
+"LBV-157","FEP",0.3,0,1,"Relapse or transition",28,"Female","Mixed","Site C",1.79,219,6618.6
+"LBV-158","FEP",12,1,0,"Censored",18.9,"Male","Right","Site A",0.71,421,8201.3
+"LBV-159","FEP",10.6,0,1,"Relapse or transition",29.1,"Male","Right","Site C",0.82,329,7890.4
+"LBV-160","FEP",12,1,0,"Censored",39,"Female","Left","Site C",0.63,210,7389
+"LBV-161","FEP",3.16,0,1,"Relapse or transition",32.2,"Male","Right","Site A",1.29,164,7554.4
+"LBV-162","FEP",3.38,0,1,"Relapse or transition",27.6,"Male","Right","Site A",1.41,246,7518.7
+"LBV-163","FEP",7.84,0,1,"Relapse or transition",24.6,"Female","Right","Site A",1.28,113,7357.1
+"LBV-164","FEP",12,1,0,"Censored",38.1,"Female","Right","Site A",1.43,213,7305.1
+"LBV-165","FEP",12,1,0,"Censored",30.6,"Male","Right","Site B",1.8,229,7410.7
+"LBV-166","FEP",12,1,0,"Censored",30.2,"Male","Right","Site A",0.36,421,7339.5
+"LBV-167","FEP",12,1,0,"Censored",26.6,"Female","Right","Site A",1.1,168,7236.3
+"LBV-168","FEP",12,1,0,"Censored",37.6,"Male","Right","Site C",0.38,283,7311.3
+"LBV-169","FEP",7.69,0,1,"Relapse or transition",23.7,"Female","Right","Site B",1.25,262,7339.6
+"LBV-170","FEP",12,1,0,"Censored",47.3,"Male","Right","Site B",0.95,222,7426.3
+"LBV-171","FEP",12,1,0,"Censored",31.1,"Male","Right","Site C",1.95,270,7911.2
+"LBV-172","FEP",3.94,0,1,"Relapse or transition",25.6,"Male","Right","Site B",0.12,219,7561.2
+"LBV-173","FEP",5.72,0,1,"Relapse or transition",38,"Male","Left","Site C",0.61,326,7356.7
+"LBV-174","FEP",12,1,0,"Censored",22.9,"Female","Right","Site C",0.61,221,7496.8
+"LBV-175","FEP",12,1,0,"Censored",40.7,"Male","Right","Site A",1.51,258,7385.9
+"LBV-176","FEP",12,1,0,"Censored",41.4,"Male","Right","Site C",0.77,219,7592.4
+"LBV-177","FEP",12,1,0,"Censored",18,"Male","Right","Site C",1.51,207,7397.2
+"LBV-178","FEP",12,1,0,"Censored",34.3,"Female","Left","Site A",1.53,285,7688.5
+"LBV-179","FEP",5.75,0,1,"Relapse or transition",36.7,"Female","Right","Site B",0.58,518,7768
+"LBV-180","FEP",12,1,0,"Censored",18,"Male","Right","Site A",0.39,196,7801.1
+"LBV-181","Chronic",12,1,0,"Censored",39.5,"Female","Right","Site C",12.87,404,6354.5
+"LBV-182","Chronic",12,1,0,"Censored",47.9,"Male","Right","Site C",8.93,362,6565.3
+"LBV-183","Chronic",3.3,0,1,"Relapse or transition",45.7,"Male","Right","Site A",5.55,347,7090.2
+"LBV-184","Chronic",5.68,0,1,"Relapse or transition",34.8,"Male","Right","Site C",8.68,429,7007.8
+"LBV-185","Chronic",3.01,0,1,"Relapse or transition",43.6,"Male","Mixed","Site C",6.24,382,7196.8
+"LBV-186","Chronic",12,1,0,"Censored",32.9,"Female","Right","Site B",3.05,569,7242.6
+"LBV-187","Chronic",6.74,0,1,"Relapse or transition",51.1,"Male","Right","Site C",10.69,476,7076.6
+"LBV-188","Chronic",9.27,0,1,"Relapse or transition",33.5,"Male","Right","Site A",6.6,607,7401.5
+"LBV-189","Chronic",6.82,0,1,"Relapse or transition",43,"Male","Mixed","Site A",6.56,364,7362.9
+"LBV-190","Chronic",2.36,0,1,"Relapse or transition",40.6,"Female","Left","Site A",5.73,397,7523.5
+"LBV-191","Chronic",4.77,0,1,"Relapse or transition",43.5,"Male","Right","Site B",5.73,526,7247.4
+"LBV-192","Chronic",0.59,0,1,"Relapse or transition",33.6,"Male","Right","Site B",16.29,374,6997
+"LBV-193","Chronic",0.75,0,1,"Relapse or transition",44.8,"Male","Right","Site A",5.55,371,6733.9
+"LBV-194","Chronic",12,1,0,"Censored",43.8,"Female","Right","Site B",8.48,275,7057.8
+"LBV-195","Chronic",10.7,0,1,"Relapse or transition",46.5,"Male","Right","Site B",8.82,464,7453.9
+"LBV-196","Chronic",4.7,0,1,"Relapse or transition",52.3,"Female","Right","Site B",8.41,544,7000.5
+"LBV-197","Chronic",1.12,0,1,"Relapse or transition",37.6,"Male","Right","Site A",4.47,104,7411
+"LBV-198","Chronic",1.99,0,1,"Relapse or transition",29.5,"Male","Right","Site C",9.47,257,7224.8
+"LBV-199","Chronic",9.38,0,1,"Relapse or transition",26.2,"Female","Right","Site B",7.62,213,6955.1
+"LBV-200","Chronic",3.77,0,1,"Relapse or transition",34.8,"Female","Right","Site A",8.57,515,6745.8
+"LBV-201","Chronic",1.5,0,1,"Relapse or transition",30.2,"Male","Right","Site B",4.33,382,7267.3
+"LBV-202","Chronic",4.48,0,1,"Relapse or transition",37.9,"Female","Right","Site C",14.87,173,6630.3
+"LBV-203","Chronic",3.43,0,1,"Relapse or transition",45.7,"Male","Right","Site C",13.62,543,7305.6
+"LBV-204","Chronic",3.06,0,1,"Relapse or transition",31.6,"Male","Right","Site A",5.85,375,7357.5
+"LBV-205","Chronic",12,1,0,"Censored",46.1,"Male","Right","Site C",7.31,391,7300.5
+"LBV-206","Chronic",3.43,0,1,"Relapse or transition",24.3,"Female","Right","Site A",6.24,440,6468.4
+"LBV-207","Chronic",7.03,0,1,"Relapse or transition",42.6,"Male","Right","Site B",6.42,488,6882.2
+"LBV-208","Chronic",12,1,0,"Censored",46.1,"Male","Right","Site C",13.17,169,6938.1
+"LBV-209","Chronic",4.35,0,1,"Relapse or transition",49,"Male","Left","Site A",8.85,455,7128.2
+"LBV-210","Chronic",12,1,0,"Censored",40.7,"Male","Right","Site C",7.28,484,7117.6
+"LBV-211","Chronic",10.28,0,1,"Relapse or transition",30.3,"Male","Right","Site A",10.79,487,6933.1
+"LBV-212","Chronic",7.26,0,1,"Relapse or transition",24.3,"Male","Mixed","Site B",6.47,668,7061.7
+"LBV-213","Chronic",5.44,0,1,"Relapse or transition",27.1,"Male","Right","Site B",6.78,590,7157.2
+"LBV-214","Chronic",1.54,0,1,"Relapse or transition",35,"Female","Right","Site A",10.32,452,7194.4
+"LBV-215","Chronic",1.11,0,1,"Relapse or transition",42.2,"Female","Right","Site C",13.01,558,6667.6
+"LBV-216","Chronic",8.81,0,1,"Relapse or transition",46.4,"Male","Right","Site C",5.46,426,6573
+"LBV-217","Chronic",12,1,0,"Censored",47.7,"Female","Right","Site C",8.47,422,6712.4
+"LBV-218","Chronic",7.91,0,1,"Relapse or transition",40.4,"Male","Right","Site C",5.74,100,7586.9
+"LBV-219","Chronic",0.43,0,1,"Relapse or transition",33.4,"Female","Right","Site A",12.92,454,6920.3
+"LBV-220","Chronic",2.3,0,1,"Relapse or transition",29.3,"Female","Right","Site B",9.17,366,7082.7
+"LBV-221","Chronic",6.8,0,1,"Relapse or transition",39.9,"Female","Left","Site C",11.04,566,6775
+"LBV-222","Chronic",1.7,0,1,"Relapse or transition",37.6,"Male","Right","Site A",8.58,593,6945.5
+"LBV-223","Chronic",12,1,0,"Censored",40.1,"Male","Right","Site A",9.9,484,7197
+"LBV-224","Chronic",6.14,0,1,"Relapse or transition",50.5,"Female","Right","Site B",5.98,596,7055.9
+"LBV-225","Chronic",1.3,0,1,"Relapse or transition",51.6,"Male","Right","Site C",3,558,7287.2
+"LBV-226","Chronic",11.14,0,1,"Relapse or transition",42,"Female","Right","Site C",6.78,470,7258.5
+"LBV-227","Chronic",12,1,0,"Censored",41.9,"Male","Right","Site A",6.09,439,6978
+"LBV-228","Chronic",9.1,0,1,"Relapse or transition",43.3,"Male","Right","Site B",5.41,404,7306.3
+"LBV-229","Chronic",12,1,0,"Censored",31.9,"Female","Mixed","Site B",6.16,458,7346.6
+"LBV-230","Chronic",12,1,0,"Censored",43.2,"Male","Left","Site B",11.84,306,7541.1
+"LBV-231","Chronic",0.29,0,1,"Relapse or transition",18.2,"Male","Right","Site A",5.79,498,7251.4
+"LBV-232","Chronic",3.27,0,1,"Relapse or transition",38.8,"Female","Right","Site B",9.77,414,6795.1
+"LBV-233","Chronic",8.53,0,1,"Relapse or transition",40.9,"Male","Right","Site A",9.21,383,7246.6
+"LBV-234","Chronic",12,1,0,"Censored",34.5,"Male","Right","Site B",4.17,525,7144.5
+"LBV-235","Chronic",3.25,0,1,"Relapse or transition",18,"Male","Right","Site C",18,515,6954.1
+"LBV-236","Chronic",12,1,0,"Censored",37,"Male","Right","Site B",4.76,310,7360.9
+"LBV-237","Chronic",2.71,0,1,"Relapse or transition",37.6,"Female","Right","Site B",14.78,693,6774.7
+"LBV-238","Chronic",2.47,0,1,"Relapse or transition",26,"Male","Right","Site B",16.45,485,7286.9
+"LBV-239","Chronic",12,1,0,"Censored",42.2,"Male","Right","Site B",5.82,444,7216.2
+"LBV-240","Chronic",5.26,0,1,"Relapse or transition",36.5,"Female","Right","Site A",11.34,411,7265.1
+"LBV-241","Chronic",7,0,1,"Relapse or transition",35,"Female","Right","Site A",5.98,436,6568.7
+"LBV-242","Chronic",6.97,0,1,"Relapse or transition",34.1,"Male","Left","Site B",6.71,525,7328.5
+"LBV-243","Chronic",7.32,0,1,"Relapse or transition",51.6,"Male","Right","Site A",7.69,507,7291.3
+"LBV-244","Chronic",1.93,0,1,"Relapse or transition",51.8,"Male","Right","Site B",8.96,480,7293.4
+"LBV-245","Chronic",3.81,0,1,"Relapse or transition",40.7,"Female","Right","Site C",6.52,340,6897.2
+"LBV-246","Chronic",4.51,0,1,"Relapse or transition",51.8,"Male","Right","Site B",7.68,491,7642.8
+"LBV-247","Chronic",8.58,0,1,"Relapse or transition",45,"Female","Mixed","Site C",8.21,276,6945.2
+"LBV-248","Chronic",4.15,0,1,"Relapse or transition",34.8,"Male","Right","Site A",7.58,492,7241.5
+"LBV-249","Chronic",6.7,0,1,"Relapse or transition",36.1,"Male","Right","Site B",4.06,537,7514.5
+"LBV-250","Chronic",0.36,0,1,"Relapse or transition",35.7,"Female","Right","Site C",6.76,581,6571.9
+"LBV-251","Chronic",12,1,0,"Censored",41.6,"Male","Right","Site C",11.18,427,7214.8
+"LBV-252","Chronic",2.01,0,1,"Relapse or transition",35.3,"Male","Left","Site A",3,356,7224.8
+"LBV-253","Chronic",12,1,0,"Censored",28.4,"Female","Right","Site A",3.32,393,7077.9
+"LBV-254","Chronic",0.6,0,1,"Relapse or transition",38,"Male","Right","Site B",4.5,189,7111.1
+"LBV-255","Chronic",12,1,0,"Censored",42.4,"Male","Left","Site A",6.69,100,7435
+"LBV-256","Chronic",12,1,0,"Censored",48.1,"Male","Left","Site C",17.2,366,7041.4
+"LBV-257","Chronic",12,1,0,"Censored",41.6,"Female","Right","Site B",5.94,422,7266.3
+"LBV-258","Chronic",2.73,0,1,"Relapse or transition",47.1,"Male","Right","Site B",8.66,494,7093.9
+"LBV-259","Chronic",2.73,0,1,"Relapse or transition",30.8,"Male","Mixed","Site B",18,519,7328.1
+"LBV-260","Chronic",12,1,0,"Censored",42.5,"Male","Right","Site B",4.93,459,7363.1
+"LBV-261","Chronic",12,1,0,"Censored",32.4,"Male","Right","Site B",6.54,558,7403.7
+"LBV-262","Chronic",1.14,0,1,"Relapse or transition",29.3,"Male","Right","Site C",5.72,119,7336.8
+"LBV-263","Chronic",12,1,0,"Censored",40.3,"Male","Right","Site A",8.78,442,7055.4
+"LBV-264","Chronic",3.24,0,1,"Relapse or transition",45,"Female","Mixed","Site B",4.22,373,6751.4
+"LBV-265","Chronic",12,1,0,"Censored",32.5,"Female","Right","Site C",18,234,6839.7
+"LBV-266","Chronic",6.74,0,1,"Relapse or transition",32.8,"Female","Right","Site C",4.64,524,6789.3
+"LBV-267","Chronic",2.25,0,1,"Relapse or transition",39.1,"Male","Right","Site A",8.78,481,7171
+"LBV-268","Chronic",10.62,0,1,"Relapse or transition",31.6,"Male","Left","Site B",6.91,487,7210.7
+"LBV-269","Chronic",12,1,0,"Censored",33.6,"Male","Left","Site B",13.02,522,7315.7
+"LBV-270","Chronic",12,1,0,"Censored",35.7,"Female","Right","Site A",9.7,332,6898.5

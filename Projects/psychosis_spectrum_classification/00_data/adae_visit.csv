@@ -1,0 +1,811 @@
+"USUBJID","GROUP","VISIT","VISIT_LABEL","VISITN","TIME","AE_YN"
+"LBV-001","HC","V0","Baseline",0,0,0
+"LBV-001","HC","V1","Month 6",1,6,0
+"LBV-001","HC","V2","Month 12",2,12,0
+"LBV-002","HC","V0","Baseline",0,0,0
+"LBV-002","HC","V1","Month 6",1,6,0
+"LBV-002","HC","V2","Month 12",2,12,0
+"LBV-003","HC","V0","Baseline",0,0,0
+"LBV-003","HC","V1","Month 6",1,6,0
+"LBV-003","HC","V2","Month 12",2,12,0
+"LBV-004","HC","V0","Baseline",0,0,0
+"LBV-004","HC","V1","Month 6",1,6,0
+"LBV-004","HC","V2","Month 12",2,12,0
+"LBV-005","HC","V0","Baseline",0,0,0
+"LBV-005","HC","V1","Month 6",1,6,0
+"LBV-005","HC","V2","Month 12",2,12,0
+"LBV-006","HC","V0","Baseline",0,0,0
+"LBV-006","HC","V1","Month 6",1,6,0
+"LBV-006","HC","V2","Month 12",2,12,0
+"LBV-007","HC","V0","Baseline",0,0,0
+"LBV-007","HC","V1","Month 6",1,6,0
+"LBV-007","HC","V2","Month 12",2,12,0
+"LBV-008","HC","V0","Baseline",0,0,0
+"LBV-008","HC","V1","Month 6",1,6,0
+"LBV-008","HC","V2","Month 12",2,12,0
+"LBV-009","HC","V0","Baseline",0,0,0
+"LBV-009","HC","V1","Month 6",1,6,0
+"LBV-009","HC","V2","Month 12",2,12,0
+"LBV-010","HC","V0","Baseline",0,0,0
+"LBV-010","HC","V1","Month 6",1,6,0
+"LBV-010","HC","V2","Month 12",2,12,1
+"LBV-011","HC","V0","Baseline",0,0,0
+"LBV-011","HC","V1","Month 6",1,6,0
+"LBV-011","HC","V2","Month 12",2,12,0
+"LBV-012","HC","V0","Baseline",0,0,0
+"LBV-012","HC","V1","Month 6",1,6,0
+"LBV-012","HC","V2","Month 12",2,12,0
+"LBV-013","HC","V0","Baseline",0,0,0
+"LBV-013","HC","V1","Month 6",1,6,0
+"LBV-013","HC","V2","Month 12",2,12,0
+"LBV-014","HC","V0","Baseline",0,0,0
+"LBV-014","HC","V1","Month 6",1,6,0
+"LBV-014","HC","V2","Month 12",2,12,0
+"LBV-015","HC","V0","Baseline",0,0,0
+"LBV-015","HC","V1","Month 6",1,6,0
+"LBV-015","HC","V2","Month 12",2,12,0
+"LBV-016","HC","V0","Baseline",0,0,0
+"LBV-016","HC","V1","Month 6",1,6,0
+"LBV-016","HC","V2","Month 12",2,12,0
+"LBV-017","HC","V0","Baseline",0,0,0
+"LBV-017","HC","V1","Month 6",1,6,0
+"LBV-017","HC","V2","Month 12",2,12,0
+"LBV-018","HC","V0","Baseline",0,0,0
+"LBV-018","HC","V1","Month 6",1,6,0
+"LBV-018","HC","V2","Month 12",2,12,0
+"LBV-019","HC","V0","Baseline",0,0,0
+"LBV-019","HC","V1","Month 6",1,6,0
+"LBV-019","HC","V2","Month 12",2,12,0
+"LBV-020","HC","V0","Baseline",0,0,0
+"LBV-020","HC","V1","Month 6",1,6,0
+"LBV-020","HC","V2","Month 12",2,12,1
+"LBV-021","HC","V0","Baseline",0,0,0
+"LBV-021","HC","V1","Month 6",1,6,1
+"LBV-021","HC","V2","Month 12",2,12,0
+"LBV-022","HC","V0","Baseline",0,0,0
+"LBV-022","HC","V1","Month 6",1,6,0
+"LBV-022","HC","V2","Month 12",2,12,0
+"LBV-023","HC","V0","Baseline",0,0,0
+"LBV-023","HC","V1","Month 6",1,6,1
+"LBV-023","HC","V2","Month 12",2,12,0
+"LBV-024","HC","V0","Baseline",0,0,0
+"LBV-024","HC","V1","Month 6",1,6,0
+"LBV-024","HC","V2","Month 12",2,12,0
+"LBV-025","HC","V0","Baseline",0,0,0
+"LBV-025","HC","V1","Month 6",1,6,0
+"LBV-025","HC","V2","Month 12",2,12,0
+"LBV-026","HC","V0","Baseline",0,0,0
+"LBV-026","HC","V1","Month 6",1,6,0
+"LBV-026","HC","V2","Month 12",2,12,0
+"LBV-027","HC","V0","Baseline",0,0,0
+"LBV-027","HC","V1","Month 6",1,6,0
+"LBV-027","HC","V2","Month 12",2,12,0
+"LBV-028","HC","V0","Baseline",0,0,0
+"LBV-028","HC","V1","Month 6",1,6,0
+"LBV-028","HC","V2","Month 12",2,12,0
+"LBV-029","HC","V0","Baseline",0,0,0
+"LBV-029","HC","V1","Month 6",1,6,0
+"LBV-029","HC","V2","Month 12",2,12,0
+"LBV-030","HC","V0","Baseline",0,0,0
+"LBV-030","HC","V1","Month 6",1,6,0
+"LBV-030","HC","V2","Month 12",2,12,0
+"LBV-031","HC","V0","Baseline",0,0,0
+"LBV-031","HC","V1","Month 6",1,6,0
+"LBV-031","HC","V2","Month 12",2,12,0
+"LBV-032","HC","V0","Baseline",0,0,0
+"LBV-032","HC","V1","Month 6",1,6,0
+"LBV-032","HC","V2","Month 12",2,12,0
+"LBV-033","HC","V0","Baseline",0,0,0
+"LBV-033","HC","V1","Month 6",1,6,0
+"LBV-033","HC","V2","Month 12",2,12,0
+"LBV-034","HC","V0","Baseline",0,0,0
+"LBV-034","HC","V1","Month 6",1,6,0
+"LBV-034","HC","V2","Month 12",2,12,0
+"LBV-035","HC","V0","Baseline",0,0,0
+"LBV-035","HC","V1","Month 6",1,6,0
+"LBV-035","HC","V2","Month 12",2,12,0
+"LBV-036","HC","V0","Baseline",0,0,0
+"LBV-036","HC","V1","Month 6",1,6,0
+"LBV-036","HC","V2","Month 12",2,12,0
+"LBV-037","HC","V0","Baseline",0,0,0
+"LBV-037","HC","V1","Month 6",1,6,0
+"LBV-037","HC","V2","Month 12",2,12,0
+"LBV-038","HC","V0","Baseline",0,0,0
+"LBV-038","HC","V1","Month 6",1,6,0
+"LBV-038","HC","V2","Month 12",2,12,1
+"LBV-039","HC","V0","Baseline",0,0,0
+"LBV-039","HC","V1","Month 6",1,6,0
+"LBV-039","HC","V2","Month 12",2,12,0
+"LBV-040","HC","V0","Baseline",0,0,0
+"LBV-040","HC","V1","Month 6",1,6,0
+"LBV-040","HC","V2","Month 12",2,12,0
+"LBV-041","HC","V0","Baseline",0,0,0
+"LBV-041","HC","V1","Month 6",1,6,0
+"LBV-041","HC","V2","Month 12",2,12,0
+"LBV-042","HC","V0","Baseline",0,0,0
+"LBV-042","HC","V1","Month 6",1,6,0
+"LBV-042","HC","V2","Month 12",2,12,0
+"LBV-043","HC","V0","Baseline",0,0,0
+"LBV-043","HC","V1","Month 6",1,6,0
+"LBV-043","HC","V2","Month 12",2,12,0
+"LBV-044","HC","V0","Baseline",0,0,0
+"LBV-044","HC","V1","Month 6",1,6,0
+"LBV-044","HC","V2","Month 12",2,12,0
+"LBV-045","HC","V0","Baseline",0,0,0
+"LBV-045","HC","V1","Month 6",1,6,0
+"LBV-045","HC","V2","Month 12",2,12,0
+"LBV-046","HC","V0","Baseline",0,0,0
+"LBV-046","HC","V1","Month 6",1,6,0
+"LBV-046","HC","V2","Month 12",2,12,1
+"LBV-047","HC","V0","Baseline",0,0,0
+"LBV-047","HC","V1","Month 6",1,6,0
+"LBV-047","HC","V2","Month 12",2,12,0
+"LBV-048","HC","V0","Baseline",0,0,0
+"LBV-048","HC","V1","Month 6",1,6,0
+"LBV-048","HC","V2","Month 12",2,12,0
+"LBV-049","HC","V0","Baseline",0,0,0
+"LBV-049","HC","V1","Month 6",1,6,0
+"LBV-049","HC","V2","Month 12",2,12,0
+"LBV-050","HC","V0","Baseline",0,0,0
+"LBV-050","HC","V1","Month 6",1,6,0
+"LBV-050","HC","V2","Month 12",2,12,0
+"LBV-051","HC","V0","Baseline",0,0,0
+"LBV-051","HC","V1","Month 6",1,6,0
+"LBV-051","HC","V2","Month 12",2,12,0
+"LBV-052","HC","V0","Baseline",0,0,0
+"LBV-052","HC","V1","Month 6",1,6,0
+"LBV-052","HC","V2","Month 12",2,12,0
+"LBV-053","HC","V0","Baseline",0,0,0
+"LBV-053","HC","V1","Month 6",1,6,0
+"LBV-053","HC","V2","Month 12",2,12,0
+"LBV-054","HC","V0","Baseline",0,0,0
+"LBV-054","HC","V1","Month 6",1,6,0
+"LBV-054","HC","V2","Month 12",2,12,0
+"LBV-055","HC","V0","Baseline",0,0,0
+"LBV-055","HC","V1","Month 6",1,6,0
+"LBV-055","HC","V2","Month 12",2,12,0
+"LBV-056","HC","V0","Baseline",0,0,0
+"LBV-056","HC","V1","Month 6",1,6,0
+"LBV-056","HC","V2","Month 12",2,12,0
+"LBV-057","HC","V0","Baseline",0,0,0
+"LBV-057","HC","V1","Month 6",1,6,0
+"LBV-057","HC","V2","Month 12",2,12,0
+"LBV-058","HC","V0","Baseline",0,0,0
+"LBV-058","HC","V1","Month 6",1,6,0
+"LBV-058","HC","V2","Month 12",2,12,0
+"LBV-059","HC","V0","Baseline",0,0,0
+"LBV-059","HC","V1","Month 6",1,6,0
+"LBV-059","HC","V2","Month 12",2,12,0
+"LBV-060","HC","V0","Baseline",0,0,0
+"LBV-060","HC","V1","Month 6",1,6,0
+"LBV-060","HC","V2","Month 12",2,12,0
+"LBV-061","HC","V0","Baseline",0,0,0
+"LBV-061","HC","V1","Month 6",1,6,0
+"LBV-061","HC","V2","Month 12",2,12,0
+"LBV-062","HC","V0","Baseline",0,0,0
+"LBV-062","HC","V1","Month 6",1,6,0
+"LBV-062","HC","V2","Month 12",2,12,1
+"LBV-063","HC","V0","Baseline",0,0,0
+"LBV-063","HC","V1","Month 6",1,6,0
+"LBV-063","HC","V2","Month 12",2,12,1
+"LBV-064","HC","V0","Baseline",0,0,0
+"LBV-064","HC","V1","Month 6",1,6,0
+"LBV-064","HC","V2","Month 12",2,12,0
+"LBV-065","HC","V0","Baseline",0,0,0
+"LBV-065","HC","V1","Month 6",1,6,0
+"LBV-065","HC","V2","Month 12",2,12,0
+"LBV-066","HC","V0","Baseline",0,0,1
+"LBV-066","HC","V1","Month 6",1,6,0
+"LBV-066","HC","V2","Month 12",2,12,1
+"LBV-067","HC","V0","Baseline",0,0,0
+"LBV-067","HC","V1","Month 6",1,6,0
+"LBV-067","HC","V2","Month 12",2,12,0
+"LBV-068","HC","V0","Baseline",0,0,0
+"LBV-068","HC","V1","Month 6",1,6,0
+"LBV-068","HC","V2","Month 12",2,12,0
+"LBV-069","HC","V0","Baseline",0,0,0
+"LBV-069","HC","V1","Month 6",1,6,0
+"LBV-069","HC","V2","Month 12",2,12,0
+"LBV-070","HC","V0","Baseline",0,0,0
+"LBV-070","HC","V1","Month 6",1,6,0
+"LBV-070","HC","V2","Month 12",2,12,0
+"LBV-071","HC","V0","Baseline",0,0,0
+"LBV-071","HC","V1","Month 6",1,6,1
+"LBV-071","HC","V2","Month 12",2,12,0
+"LBV-072","HC","V0","Baseline",0,0,0
+"LBV-072","HC","V1","Month 6",1,6,0
+"LBV-072","HC","V2","Month 12",2,12,0
+"LBV-073","HC","V0","Baseline",0,0,0
+"LBV-073","HC","V1","Month 6",1,6,0
+"LBV-073","HC","V2","Month 12",2,12,0
+"LBV-074","HC","V0","Baseline",0,0,0
+"LBV-074","HC","V1","Month 6",1,6,0
+"LBV-074","HC","V2","Month 12",2,12,0
+"LBV-075","HC","V0","Baseline",0,0,0
+"LBV-075","HC","V1","Month 6",1,6,0
+"LBV-075","HC","V2","Month 12",2,12,0
+"LBV-076","HC","V0","Baseline",0,0,0
+"LBV-076","HC","V1","Month 6",1,6,0
+"LBV-076","HC","V2","Month 12",2,12,0
+"LBV-077","HC","V0","Baseline",0,0,0
+"LBV-077","HC","V1","Month 6",1,6,0
+"LBV-077","HC","V2","Month 12",2,12,0
+"LBV-078","HC","V0","Baseline",0,0,0
+"LBV-078","HC","V1","Month 6",1,6,0
+"LBV-078","HC","V2","Month 12",2,12,1
+"LBV-079","HC","V0","Baseline",0,0,0
+"LBV-079","HC","V1","Month 6",1,6,0
+"LBV-079","HC","V2","Month 12",2,12,0
+"LBV-080","HC","V0","Baseline",0,0,0
+"LBV-080","HC","V1","Month 6",1,6,0
+"LBV-080","HC","V2","Month 12",2,12,0
+"LBV-081","HC","V0","Baseline",0,0,0
+"LBV-081","HC","V1","Month 6",1,6,0
+"LBV-081","HC","V2","Month 12",2,12,0
+"LBV-082","HC","V0","Baseline",0,0,0
+"LBV-082","HC","V1","Month 6",1,6,0
+"LBV-082","HC","V2","Month 12",2,12,0
+"LBV-083","HC","V0","Baseline",0,0,0
+"LBV-083","HC","V1","Month 6",1,6,0
+"LBV-083","HC","V2","Month 12",2,12,0
+"LBV-084","HC","V0","Baseline",0,0,0
+"LBV-084","HC","V1","Month 6",1,6,0
+"LBV-084","HC","V2","Month 12",2,12,0
+"LBV-085","HC","V0","Baseline",0,0,0
+"LBV-085","HC","V1","Month 6",1,6,0
+"LBV-085","HC","V2","Month 12",2,12,0
+"LBV-086","HC","V0","Baseline",0,0,0
+"LBV-086","HC","V1","Month 6",1,6,0
+"LBV-086","HC","V2","Month 12",2,12,0
+"LBV-087","HC","V0","Baseline",0,0,0
+"LBV-087","HC","V1","Month 6",1,6,0
+"LBV-087","HC","V2","Month 12",2,12,0
+"LBV-088","HC","V0","Baseline",0,0,0
+"LBV-088","HC","V1","Month 6",1,6,0
+"LBV-088","HC","V2","Month 12",2,12,0
+"LBV-089","HC","V0","Baseline",0,0,0
+"LBV-089","HC","V1","Month 6",1,6,0
+"LBV-089","HC","V2","Month 12",2,12,0
+"LBV-090","HC","V0","Baseline",0,0,0
+"LBV-090","HC","V1","Month 6",1,6,0
+"LBV-090","HC","V2","Month 12",2,12,0
+"LBV-091","FEP","V0","Baseline",0,0,1
+"LBV-091","FEP","V1","Month 6",1,6,1
+"LBV-091","FEP","V2","Month 12",2,12,1
+"LBV-092","FEP","V0","Baseline",0,0,0
+"LBV-092","FEP","V1","Month 6",1,6,0
+"LBV-092","FEP","V2","Month 12",2,12,0
+"LBV-093","FEP","V0","Baseline",0,0,0
+"LBV-093","FEP","V1","Month 6",1,6,0
+"LBV-093","FEP","V2","Month 12",2,12,1
+"LBV-094","FEP","V0","Baseline",0,0,0
+"LBV-094","FEP","V1","Month 6",1,6,0
+"LBV-094","FEP","V2","Month 12",2,12,0
+"LBV-095","FEP","V0","Baseline",0,0,1
+"LBV-095","FEP","V1","Month 6",1,6,1
+"LBV-095","FEP","V2","Month 12",2,12,1
+"LBV-096","FEP","V0","Baseline",0,0,0
+"LBV-096","FEP","V1","Month 6",1,6,0
+"LBV-096","FEP","V2","Month 12",2,12,0
+"LBV-097","FEP","V0","Baseline",0,0,0
+"LBV-097","FEP","V1","Month 6",1,6,0
+"LBV-097","FEP","V2","Month 12",2,12,0
+"LBV-098","FEP","V0","Baseline",0,0,0
+"LBV-098","FEP","V1","Month 6",1,6,0
+"LBV-098","FEP","V2","Month 12",2,12,0
+"LBV-099","FEP","V0","Baseline",0,0,1
+"LBV-099","FEP","V1","Month 6",1,6,0
+"LBV-099","FEP","V2","Month 12",2,12,0
+"LBV-100","FEP","V0","Baseline",0,0,0
+"LBV-100","FEP","V1","Month 6",1,6,0
+"LBV-100","FEP","V2","Month 12",2,12,0
+"LBV-101","FEP","V0","Baseline",0,0,0
+"LBV-101","FEP","V1","Month 6",1,6,0
+"LBV-101","FEP","V2","Month 12",2,12,0
+"LBV-102","FEP","V0","Baseline",0,0,0
+"LBV-102","FEP","V1","Month 6",1,6,0
+"LBV-102","FEP","V2","Month 12",2,12,0
+"LBV-103","FEP","V0","Baseline",0,0,0
+"LBV-103","FEP","V1","Month 6",1,6,1
+"LBV-103","FEP","V2","Month 12",2,12,0
+"LBV-104","FEP","V0","Baseline",0,0,0
+"LBV-104","FEP","V1","Month 6",1,6,0
+"LBV-104","FEP","V2","Month 12",2,12,0
+"LBV-105","FEP","V0","Baseline",0,0,0
+"LBV-105","FEP","V1","Month 6",1,6,0
+"LBV-105","FEP","V2","Month 12",2,12,0
+"LBV-106","FEP","V0","Baseline",0,0,0
+"LBV-106","FEP","V1","Month 6",1,6,1
+"LBV-106","FEP","V2","Month 12",2,12,0
+"LBV-107","FEP","V0","Baseline",0,0,0
+"LBV-107","FEP","V1","Month 6",1,6,0
+"LBV-107","FEP","V2","Month 12",2,12,1
+"LBV-108","FEP","V0","Baseline",0,0,0
+"LBV-108","FEP","V1","Month 6",1,6,0
+"LBV-108","FEP","V2","Month 12",2,12,0
+"LBV-109","FEP","V0","Baseline",0,0,1
+"LBV-109","FEP","V1","Month 6",1,6,0
+"LBV-109","FEP","V2","Month 12",2,12,0
+"LBV-110","FEP","V0","Baseline",0,0,0
+"LBV-110","FEP","V1","Month 6",1,6,0
+"LBV-110","FEP","V2","Month 12",2,12,0
+"LBV-111","FEP","V0","Baseline",0,0,1
+"LBV-111","FEP","V1","Month 6",1,6,1
+"LBV-111","FEP","V2","Month 12",2,12,0
+"LBV-112","FEP","V0","Baseline",0,0,0
+"LBV-112","FEP","V1","Month 6",1,6,0
+"LBV-112","FEP","V2","Month 12",2,12,0
+"LBV-113","FEP","V0","Baseline",0,0,0
+"LBV-113","FEP","V1","Month 6",1,6,1
+"LBV-113","FEP","V2","Month 12",2,12,0
+"LBV-114","FEP","V0","Baseline",0,0,0
+"LBV-114","FEP","V1","Month 6",1,6,0
+"LBV-114","FEP","V2","Month 12",2,12,0
+"LBV-115","FEP","V0","Baseline",0,0,1
+"LBV-115","FEP","V1","Month 6",1,6,0
+"LBV-115","FEP","V2","Month 12",2,12,1
+"LBV-116","FEP","V0","Baseline",0,0,0
+"LBV-116","FEP","V1","Month 6",1,6,0
+"LBV-116","FEP","V2","Month 12",2,12,0
+"LBV-117","FEP","V0","Baseline",0,0,0
+"LBV-117","FEP","V1","Month 6",1,6,0
+"LBV-117","FEP","V2","Month 12",2,12,1
+"LBV-118","FEP","V0","Baseline",0,0,0
+"LBV-118","FEP","V1","Month 6",1,6,0
+"LBV-118","FEP","V2","Month 12",2,12,0
+"LBV-119","FEP","V0","Baseline",0,0,0
+"LBV-119","FEP","V1","Month 6",1,6,0
+"LBV-119","FEP","V2","Month 12",2,12,0
+"LBV-120","FEP","V0","Baseline",0,0,0
+"LBV-120","FEP","V1","Month 6",1,6,0
+"LBV-120","FEP","V2","Month 12",2,12,1
+"LBV-121","FEP","V0","Baseline",0,0,0
+"LBV-121","FEP","V1","Month 6",1,6,0
+"LBV-121","FEP","V2","Month 12",2,12,1
+"LBV-122","FEP","V0","Baseline",0,0,0
+"LBV-122","FEP","V1","Month 6",1,6,1
+"LBV-122","FEP","V2","Month 12",2,12,0
+"LBV-123","FEP","V0","Baseline",0,0,0
+"LBV-123","FEP","V1","Month 6",1,6,1
+"LBV-123","FEP","V2","Month 12",2,12,1
+"LBV-124","FEP","V0","Baseline",0,0,0
+"LBV-124","FEP","V1","Month 6",1,6,1
+"LBV-124","FEP","V2","Month 12",2,12,0
+"LBV-125","FEP","V0","Baseline",0,0,0
+"LBV-125","FEP","V1","Month 6",1,6,0
+"LBV-125","FEP","V2","Month 12",2,12,0
+"LBV-126","FEP","V0","Baseline",0,0,1
+"LBV-126","FEP","V1","Month 6",1,6,0
+"LBV-126","FEP","V2","Month 12",2,12,0
+"LBV-127","FEP","V0","Baseline",0,0,0
+"LBV-127","FEP","V1","Month 6",1,6,0
+"LBV-127","FEP","V2","Month 12",2,12,0
+"LBV-128","FEP","V0","Baseline",0,0,0
+"LBV-128","FEP","V1","Month 6",1,6,0
+"LBV-128","FEP","V2","Month 12",2,12,0
+"LBV-129","FEP","V0","Baseline",0,0,1
+"LBV-129","FEP","V1","Month 6",1,6,0
+"LBV-129","FEP","V2","Month 12",2,12,0
+"LBV-130","FEP","V0","Baseline",0,0,0
+"LBV-130","FEP","V1","Month 6",1,6,0
+"LBV-130","FEP","V2","Month 12",2,12,1
+"LBV-131","FEP","V0","Baseline",0,0,0
+"LBV-131","FEP","V1","Month 6",1,6,0
+"LBV-131","FEP","V2","Month 12",2,12,0
+"LBV-132","FEP","V0","Baseline",0,0,0
+"LBV-132","FEP","V1","Month 6",1,6,0
+"LBV-132","FEP","V2","Month 12",2,12,0
+"LBV-133","FEP","V0","Baseline",0,0,0
+"LBV-133","FEP","V1","Month 6",1,6,0
+"LBV-133","FEP","V2","Month 12",2,12,1
+"LBV-134","FEP","V0","Baseline",0,0,1
+"LBV-134","FEP","V1","Month 6",1,6,0
+"LBV-134","FEP","V2","Month 12",2,12,0
+"LBV-135","FEP","V0","Baseline",0,0,0
+"LBV-135","FEP","V1","Month 6",1,6,0
+"LBV-135","FEP","V2","Month 12",2,12,0
+"LBV-136","FEP","V0","Baseline",0,0,0
+"LBV-136","FEP","V1","Month 6",1,6,1
+"LBV-136","FEP","V2","Month 12",2,12,0
+"LBV-137","FEP","V0","Baseline",0,0,0
+"LBV-137","FEP","V1","Month 6",1,6,1
+"LBV-137","FEP","V2","Month 12",2,12,1
+"LBV-138","FEP","V0","Baseline",0,0,0
+"LBV-138","FEP","V1","Month 6",1,6,0
+"LBV-138","FEP","V2","Month 12",2,12,0
+"LBV-139","FEP","V0","Baseline",0,0,0
+"LBV-139","FEP","V1","Month 6",1,6,0
+"LBV-139","FEP","V2","Month 12",2,12,0
+"LBV-140","FEP","V0","Baseline",0,0,0
+"LBV-140","FEP","V1","Month 6",1,6,1
+"LBV-140","FEP","V2","Month 12",2,12,1
+"LBV-141","FEP","V0","Baseline",0,0,0
+"LBV-141","FEP","V1","Month 6",1,6,0
+"LBV-141","FEP","V2","Month 12",2,12,0
+"LBV-142","FEP","V0","Baseline",0,0,0
+"LBV-142","FEP","V1","Month 6",1,6,0
+"LBV-142","FEP","V2","Month 12",2,12,0
+"LBV-143","FEP","V0","Baseline",0,0,0
+"LBV-143","FEP","V1","Month 6",1,6,1
+"LBV-143","FEP","V2","Month 12",2,12,0
+"LBV-144","FEP","V0","Baseline",0,0,0
+"LBV-144","FEP","V1","Month 6",1,6,0
+"LBV-144","FEP","V2","Month 12",2,12,0
+"LBV-145","FEP","V0","Baseline",0,0,0
+"LBV-145","FEP","V1","Month 6",1,6,1
+"LBV-145","FEP","V2","Month 12",2,12,1
+"LBV-146","FEP","V0","Baseline",0,0,0
+"LBV-146","FEP","V1","Month 6",1,6,1
+"LBV-146","FEP","V2","Month 12",2,12,1
+"LBV-147","FEP","V0","Baseline",0,0,0
+"LBV-147","FEP","V1","Month 6",1,6,0
+"LBV-147","FEP","V2","Month 12",2,12,0
+"LBV-148","FEP","V0","Baseline",0,0,0
+"LBV-148","FEP","V1","Month 6",1,6,0
+"LBV-148","FEP","V2","Month 12",2,12,0
+"LBV-149","FEP","V0","Baseline",0,0,0
+"LBV-149","FEP","V1","Month 6",1,6,0
+"LBV-149","FEP","V2","Month 12",2,12,0
+"LBV-150","FEP","V0","Baseline",0,0,0
+"LBV-150","FEP","V1","Month 6",1,6,0
+"LBV-150","FEP","V2","Month 12",2,12,0
+"LBV-151","FEP","V0","Baseline",0,0,0
+"LBV-151","FEP","V1","Month 6",1,6,0
+"LBV-151","FEP","V2","Month 12",2,12,0
+"LBV-152","FEP","V0","Baseline",0,0,0
+"LBV-152","FEP","V1","Month 6",1,6,0
+"LBV-152","FEP","V2","Month 12",2,12,1
+"LBV-153","FEP","V0","Baseline",0,0,0
+"LBV-153","FEP","V1","Month 6",1,6,0
+"LBV-153","FEP","V2","Month 12",2,12,1
+"LBV-154","FEP","V0","Baseline",0,0,0
+"LBV-154","FEP","V1","Month 6",1,6,1
+"LBV-154","FEP","V2","Month 12",2,12,1
+"LBV-155","FEP","V0","Baseline",0,0,0
+"LBV-155","FEP","V1","Month 6",1,6,0
+"LBV-155","FEP","V2","Month 12",2,12,0
+"LBV-156","FEP","V0","Baseline",0,0,0
+"LBV-156","FEP","V1","Month 6",1,6,0
+"LBV-156","FEP","V2","Month 12",2,12,0
+"LBV-157","FEP","V0","Baseline",0,0,0
+"LBV-157","FEP","V1","Month 6",1,6,0
+"LBV-157","FEP","V2","Month 12",2,12,1
+"LBV-158","FEP","V0","Baseline",0,0,0
+"LBV-158","FEP","V1","Month 6",1,6,0
+"LBV-158","FEP","V2","Month 12",2,12,0
+"LBV-159","FEP","V0","Baseline",0,0,1
+"LBV-159","FEP","V1","Month 6",1,6,0
+"LBV-159","FEP","V2","Month 12",2,12,1
+"LBV-160","FEP","V0","Baseline",0,0,0
+"LBV-160","FEP","V1","Month 6",1,6,0
+"LBV-160","FEP","V2","Month 12",2,12,0
+"LBV-161","FEP","V0","Baseline",0,0,0
+"LBV-161","FEP","V1","Month 6",1,6,0
+"LBV-161","FEP","V2","Month 12",2,12,0
+"LBV-162","FEP","V0","Baseline",0,0,0
+"LBV-162","FEP","V1","Month 6",1,6,1
+"LBV-162","FEP","V2","Month 12",2,12,0
+"LBV-163","FEP","V0","Baseline",0,0,0
+"LBV-163","FEP","V1","Month 6",1,6,0
+"LBV-163","FEP","V2","Month 12",2,12,1
+"LBV-164","FEP","V0","Baseline",0,0,0
+"LBV-164","FEP","V1","Month 6",1,6,0
+"LBV-164","FEP","V2","Month 12",2,12,0
+"LBV-165","FEP","V0","Baseline",0,0,0
+"LBV-165","FEP","V1","Month 6",1,6,0
+"LBV-165","FEP","V2","Month 12",2,12,0
+"LBV-166","FEP","V0","Baseline",0,0,0
+"LBV-166","FEP","V1","Month 6",1,6,0
+"LBV-166","FEP","V2","Month 12",2,12,1
+"LBV-167","FEP","V0","Baseline",0,0,1
+"LBV-167","FEP","V1","Month 6",1,6,1
+"LBV-167","FEP","V2","Month 12",2,12,1
+"LBV-168","FEP","V0","Baseline",0,0,0
+"LBV-168","FEP","V1","Month 6",1,6,0
+"LBV-168","FEP","V2","Month 12",2,12,0
+"LBV-169","FEP","V0","Baseline",0,0,0
+"LBV-169","FEP","V1","Month 6",1,6,0
+"LBV-169","FEP","V2","Month 12",2,12,1
+"LBV-170","FEP","V0","Baseline",0,0,0
+"LBV-170","FEP","V1","Month 6",1,6,1
+"LBV-170","FEP","V2","Month 12",2,12,1
+"LBV-171","FEP","V0","Baseline",0,0,0
+"LBV-171","FEP","V1","Month 6",1,6,0
+"LBV-171","FEP","V2","Month 12",2,12,0
+"LBV-172","FEP","V0","Baseline",0,0,0
+"LBV-172","FEP","V1","Month 6",1,6,0
+"LBV-172","FEP","V2","Month 12",2,12,1
+"LBV-173","FEP","V0","Baseline",0,0,0
+"LBV-173","FEP","V1","Month 6",1,6,1
+"LBV-173","FEP","V2","Month 12",2,12,0
+"LBV-174","FEP","V0","Baseline",0,0,0
+"LBV-174","FEP","V1","Month 6",1,6,0
+"LBV-174","FEP","V2","Month 12",2,12,0
+"LBV-175","FEP","V0","Baseline",0,0,0
+"LBV-175","FEP","V1","Month 6",1,6,1
+"LBV-175","FEP","V2","Month 12",2,12,0
+"LBV-176","FEP","V0","Baseline",0,0,0
+"LBV-176","FEP","V1","Month 6",1,6,0
+"LBV-176","FEP","V2","Month 12",2,12,0
+"LBV-177","FEP","V0","Baseline",0,0,0
+"LBV-177","FEP","V1","Month 6",1,6,0
+"LBV-177","FEP","V2","Month 12",2,12,1
+"LBV-178","FEP","V0","Baseline",0,0,0
+"LBV-178","FEP","V1","Month 6",1,6,0
+"LBV-178","FEP","V2","Month 12",2,12,0
+"LBV-179","FEP","V0","Baseline",0,0,0
+"LBV-179","FEP","V1","Month 6",1,6,1
+"LBV-179","FEP","V2","Month 12",2,12,1
+"LBV-180","FEP","V0","Baseline",0,0,0
+"LBV-180","FEP","V1","Month 6",1,6,0
+"LBV-180","FEP","V2","Month 12",2,12,0
+"LBV-181","Chronic","V0","Baseline",0,0,1
+"LBV-181","Chronic","V1","Month 6",1,6,0
+"LBV-181","Chronic","V2","Month 12",2,12,0
+"LBV-182","Chronic","V0","Baseline",0,0,0
+"LBV-182","Chronic","V1","Month 6",1,6,1
+"LBV-182","Chronic","V2","Month 12",2,12,0
+"LBV-183","Chronic","V0","Baseline",0,0,0
+"LBV-183","Chronic","V1","Month 6",1,6,0
+"LBV-183","Chronic","V2","Month 12",2,12,1
+"LBV-184","Chronic","V0","Baseline",0,0,0
+"LBV-184","Chronic","V1","Month 6",1,6,1
+"LBV-184","Chronic","V2","Month 12",2,12,1
+"LBV-185","Chronic","V0","Baseline",0,0,1
+"LBV-185","Chronic","V1","Month 6",1,6,0
+"LBV-185","Chronic","V2","Month 12",2,12,1
+"LBV-186","Chronic","V0","Baseline",0,0,0
+"LBV-186","Chronic","V1","Month 6",1,6,0
+"LBV-186","Chronic","V2","Month 12",2,12,1
+"LBV-187","Chronic","V0","Baseline",0,0,0
+"LBV-187","Chronic","V1","Month 6",1,6,1
+"LBV-187","Chronic","V2","Month 12",2,12,0
+"LBV-188","Chronic","V0","Baseline",0,0,0
+"LBV-188","Chronic","V1","Month 6",1,6,1
+"LBV-188","Chronic","V2","Month 12",2,12,0
+"LBV-189","Chronic","V0","Baseline",0,0,0
+"LBV-189","Chronic","V1","Month 6",1,6,0
+"LBV-189","Chronic","V2","Month 12",2,12,0
+"LBV-190","Chronic","V0","Baseline",0,0,0
+"LBV-190","Chronic","V1","Month 6",1,6,0
+"LBV-190","Chronic","V2","Month 12",2,12,1
+"LBV-191","Chronic","V0","Baseline",0,0,1
+"LBV-191","Chronic","V1","Month 6",1,6,0
+"LBV-191","Chronic","V2","Month 12",2,12,0
+"LBV-192","Chronic","V0","Baseline",0,0,1
+"LBV-192","Chronic","V1","Month 6",1,6,0
+"LBV-192","Chronic","V2","Month 12",2,12,0
+"LBV-193","Chronic","V0","Baseline",0,0,0
+"LBV-193","Chronic","V1","Month 6",1,6,0
+"LBV-193","Chronic","V2","Month 12",2,12,1
+"LBV-194","Chronic","V0","Baseline",0,0,1
+"LBV-194","Chronic","V1","Month 6",1,6,1
+"LBV-194","Chronic","V2","Month 12",2,12,0
+"LBV-195","Chronic","V0","Baseline",0,0,0
+"LBV-195","Chronic","V1","Month 6",1,6,1
+"LBV-195","Chronic","V2","Month 12",2,12,1
+"LBV-196","Chronic","V0","Baseline",0,0,1
+"LBV-196","Chronic","V1","Month 6",1,6,1
+"LBV-196","Chronic","V2","Month 12",2,12,1
+"LBV-197","Chronic","V0","Baseline",0,0,0
+"LBV-197","Chronic","V1","Month 6",1,6,0
+"LBV-197","Chronic","V2","Month 12",2,12,0
+"LBV-198","Chronic","V0","Baseline",0,0,1
+"LBV-198","Chronic","V1","Month 6",1,6,0
+"LBV-198","Chronic","V2","Month 12",2,12,0
+"LBV-199","Chronic","V0","Baseline",0,0,0
+"LBV-199","Chronic","V1","Month 6",1,6,0
+"LBV-199","Chronic","V2","Month 12",2,12,0
+"LBV-200","Chronic","V0","Baseline",0,0,0
+"LBV-200","Chronic","V1","Month 6",1,6,0
+"LBV-200","Chronic","V2","Month 12",2,12,0
+"LBV-201","Chronic","V0","Baseline",0,0,0
+"LBV-201","Chronic","V1","Month 6",1,6,1
+"LBV-201","Chronic","V2","Month 12",2,12,0
+"LBV-202","Chronic","V0","Baseline",0,0,0
+"LBV-202","Chronic","V1","Month 6",1,6,0
+"LBV-202","Chronic","V2","Month 12",2,12,0
+"LBV-203","Chronic","V0","Baseline",0,0,0
+"LBV-203","Chronic","V1","Month 6",1,6,0
+"LBV-203","Chronic","V2","Month 12",2,12,1
+"LBV-204","Chronic","V0","Baseline",0,0,1
+"LBV-204","Chronic","V1","Month 6",1,6,1
+"LBV-204","Chronic","V2","Month 12",2,12,0
+"LBV-205","Chronic","V0","Baseline",0,0,0
+"LBV-205","Chronic","V1","Month 6",1,6,0
+"LBV-205","Chronic","V2","Month 12",2,12,0
+"LBV-206","Chronic","V0","Baseline",0,0,0
+"LBV-206","Chronic","V1","Month 6",1,6,1
+"LBV-206","Chronic","V2","Month 12",2,12,1
+"LBV-207","Chronic","V0","Baseline",0,0,1
+"LBV-207","Chronic","V1","Month 6",1,6,1
+"LBV-207","Chronic","V2","Month 12",2,12,0
+"LBV-208","Chronic","V0","Baseline",0,0,0
+"LBV-208","Chronic","V1","Month 6",1,6,0
+"LBV-208","Chronic","V2","Month 12",2,12,0
+"LBV-209","Chronic","V0","Baseline",0,0,1
+"LBV-209","Chronic","V1","Month 6",1,6,1
+"LBV-209","Chronic","V2","Month 12",2,12,1
+"LBV-210","Chronic","V0","Baseline",0,0,0
+"LBV-210","Chronic","V1","Month 6",1,6,0
+"LBV-210","Chronic","V2","Month 12",2,12,0
+"LBV-211","Chronic","V0","Baseline",0,0,0
+"LBV-211","Chronic","V1","Month 6",1,6,0
+"LBV-211","Chronic","V2","Month 12",2,12,0
+"LBV-212","Chronic","V0","Baseline",0,0,1
+"LBV-212","Chronic","V1","Month 6",1,6,0
+"LBV-212","Chronic","V2","Month 12",2,12,0
+"LBV-213","Chronic","V0","Baseline",0,0,1
+"LBV-213","Chronic","V1","Month 6",1,6,0
+"LBV-213","Chronic","V2","Month 12",2,12,0
+"LBV-214","Chronic","V0","Baseline",0,0,0
+"LBV-214","Chronic","V1","Month 6",1,6,0
+"LBV-214","Chronic","V2","Month 12",2,12,1
+"LBV-215","Chronic","V0","Baseline",0,0,0
+"LBV-215","Chronic","V1","Month 6",1,6,0
+"LBV-215","Chronic","V2","Month 12",2,12,0
+"LBV-216","Chronic","V0","Baseline",0,0,0
+"LBV-216","Chronic","V1","Month 6",1,6,1
+"LBV-216","Chronic","V2","Month 12",2,12,1
+"LBV-217","Chronic","V0","Baseline",0,0,1
+"LBV-217","Chronic","V1","Month 6",1,6,1
+"LBV-217","Chronic","V2","Month 12",2,12,0
+"LBV-218","Chronic","V0","Baseline",0,0,0
+"LBV-218","Chronic","V1","Month 6",1,6,0
+"LBV-218","Chronic","V2","Month 12",2,12,1
+"LBV-219","Chronic","V0","Baseline",0,0,1
+"LBV-219","Chronic","V1","Month 6",1,6,0
+"LBV-219","Chronic","V2","Month 12",2,12,0
+"LBV-220","Chronic","V0","Baseline",0,0,0
+"LBV-220","Chronic","V1","Month 6",1,6,1
+"LBV-220","Chronic","V2","Month 12",2,12,0
+"LBV-221","Chronic","V0","Baseline",0,0,0
+"LBV-221","Chronic","V1","Month 6",1,6,1
+"LBV-221","Chronic","V2","Month 12",2,12,0
+"LBV-222","Chronic","V0","Baseline",0,0,1
+"LBV-222","Chronic","V1","Month 6",1,6,0
+"LBV-222","Chronic","V2","Month 12",2,12,0
+"LBV-223","Chronic","V0","Baseline",0,0,1
+"LBV-223","Chronic","V1","Month 6",1,6,1
+"LBV-223","Chronic","V2","Month 12",2,12,0
+"LBV-224","Chronic","V0","Baseline",0,0,1
+"LBV-224","Chronic","V1","Month 6",1,6,0
+"LBV-224","Chronic","V2","Month 12",2,12,1
+"LBV-225","Chronic","V0","Baseline",0,0,0
+"LBV-225","Chronic","V1","Month 6",1,6,0
+"LBV-225","Chronic","V2","Month 12",2,12,0
+"LBV-226","Chronic","V0","Baseline",0,0,0
+"LBV-226","Chronic","V1","Month 6",1,6,0
+"LBV-226","Chronic","V2","Month 12",2,12,0
+"LBV-227","Chronic","V0","Baseline",0,0,0
+"LBV-227","Chronic","V1","Month 6",1,6,0
+"LBV-227","Chronic","V2","Month 12",2,12,1
+"LBV-228","Chronic","V0","Baseline",0,0,0
+"LBV-228","Chronic","V1","Month 6",1,6,1
+"LBV-228","Chronic","V2","Month 12",2,12,0
+"LBV-229","Chronic","V0","Baseline",0,0,0
+"LBV-229","Chronic","V1","Month 6",1,6,0
+"LBV-229","Chronic","V2","Month 12",2,12,0
+"LBV-230","Chronic","V0","Baseline",0,0,0
+"LBV-230","Chronic","V1","Month 6",1,6,0
+"LBV-230","Chronic","V2","Month 12",2,12,0
+"LBV-231","Chronic","V0","Baseline",0,0,1
+"LBV-231","Chronic","V1","Month 6",1,6,1
+"LBV-231","Chronic","V2","Month 12",2,12,0
+"LBV-232","Chronic","V0","Baseline",0,0,0
+"LBV-232","Chronic","V1","Month 6",1,6,0
+"LBV-232","Chronic","V2","Month 12",2,12,1
+"LBV-233","Chronic","V0","Baseline",0,0,1
+"LBV-233","Chronic","V1","Month 6",1,6,0
+"LBV-233","Chronic","V2","Month 12",2,12,1
+"LBV-234","Chronic","V0","Baseline",0,0,0
+"LBV-234","Chronic","V1","Month 6",1,6,0
+"LBV-234","Chronic","V2","Month 12",2,12,0
+"LBV-235","Chronic","V0","Baseline",0,0,0
+"LBV-235","Chronic","V1","Month 6",1,6,0
+"LBV-235","Chronic","V2","Month 12",2,12,1
+"LBV-236","Chronic","V0","Baseline",0,0,0
+"LBV-236","Chronic","V1","Month 6",1,6,0
+"LBV-236","Chronic","V2","Month 12",2,12,1
+"LBV-237","Chronic","V0","Baseline",0,0,1
+"LBV-237","Chronic","V1","Month 6",1,6,0
+"LBV-237","Chronic","V2","Month 12",2,12,1
+"LBV-238","Chronic","V0","Baseline",0,0,0
+"LBV-238","Chronic","V1","Month 6",1,6,0
+"LBV-238","Chronic","V2","Month 12",2,12,1
+"LBV-239","Chronic","V0","Baseline",0,0,1
+"LBV-239","Chronic","V1","Month 6",1,6,0
+"LBV-239","Chronic","V2","Month 12",2,12,0
+"LBV-240","Chronic","V0","Baseline",0,0,0
+"LBV-240","Chronic","V1","Month 6",1,6,1
+"LBV-240","Chronic","V2","Month 12",2,12,0
+"LBV-241","Chronic","V0","Baseline",0,0,0
+"LBV-241","Chronic","V1","Month 6",1,6,0
+"LBV-241","Chronic","V2","Month 12",2,12,1
+"LBV-242","Chronic","V0","Baseline",0,0,0
+"LBV-242","Chronic","V1","Month 6",1,6,1
+"LBV-242","Chronic","V2","Month 12",2,12,0
+"LBV-243","Chronic","V0","Baseline",0,0,0
+"LBV-243","Chronic","V1","Month 6",1,6,0
+"LBV-243","Chronic","V2","Month 12",2,12,0
+"LBV-244","Chronic","V0","Baseline",0,0,0
+"LBV-244","Chronic","V1","Month 6",1,6,1
+"LBV-244","Chronic","V2","Month 12",2,12,1
+"LBV-245","Chronic","V0","Baseline",0,0,1
+"LBV-245","Chronic","V1","Month 6",1,6,1
+"LBV-245","Chronic","V2","Month 12",2,12,1
+"LBV-246","Chronic","V0","Baseline",0,0,1
+"LBV-246","Chronic","V1","Month 6",1,6,1
+"LBV-246","Chronic","V2","Month 12",2,12,0
+"LBV-247","Chronic","V0","Baseline",0,0,0
+"LBV-247","Chronic","V1","Month 6",1,6,0
+"LBV-247","Chronic","V2","Month 12",2,12,0
+"LBV-248","Chronic","V0","Baseline",0,0,0
+"LBV-248","Chronic","V1","Month 6",1,6,0
+"LBV-248","Chronic","V2","Month 12",2,12,0
+"LBV-249","Chronic","V0","Baseline",0,0,0
+"LBV-249","Chronic","V1","Month 6",1,6,0
+"LBV-249","Chronic","V2","Month 12",2,12,0
+"LBV-250","Chronic","V0","Baseline",0,0,0
+"LBV-250","Chronic","V1","Month 6",1,6,0
+"LBV-250","Chronic","V2","Month 12",2,12,1
+"LBV-251","Chronic","V0","Baseline",0,0,0
+"LBV-251","Chronic","V1","Month 6",1,6,1
+"LBV-251","Chronic","V2","Month 12",2,12,0
+"LBV-252","Chronic","V0","Baseline",0,0,0
+"LBV-252","Chronic","V1","Month 6",1,6,1
+"LBV-252","Chronic","V2","Month 12",2,12,1
+"LBV-253","Chronic","V0","Baseline",0,0,0
+"LBV-253","Chronic","V1","Month 6",1,6,0
+"LBV-253","Chronic","V2","Month 12",2,12,0
+"LBV-254","Chronic","V0","Baseline",0,0,0
+"LBV-254","Chronic","V1","Month 6",1,6,0
+"LBV-254","Chronic","V2","Month 12",2,12,1
+"LBV-255","Chronic","V0","Baseline",0,0,0
+"LBV-255","Chronic","V1","Month 6",1,6,0
+"LBV-255","Chronic","V2","Month 12",2,12,1
+"LBV-256","Chronic","V0","Baseline",0,0,1
+"LBV-256","Chronic","V1","Month 6",1,6,0
+"LBV-256","Chronic","V2","Month 12",2,12,0
+"LBV-257","Chronic","V0","Baseline",0,0,0
+"LBV-257","Chronic","V1","Month 6",1,6,0
+"LBV-257","Chronic","V2","Month 12",2,12,0
+"LBV-258","Chronic","V0","Baseline",0,0,1
+"LBV-258","Chronic","V1","Month 6",1,6,0
+"LBV-258","Chronic","V2","Month 12",2,12,0
+"LBV-259","Chronic","V0","Baseline",0,0,1
+"LBV-259","Chronic","V1","Month 6",1,6,0
+"LBV-259","Chronic","V2","Month 12",2,12,1
+"LBV-260","Chronic","V0","Baseline",0,0,0
+"LBV-260","Chronic","V1","Month 6",1,6,1
+"LBV-260","Chronic","V2","Month 12",2,12,0
+"LBV-261","Chronic","V0","Baseline",0,0,1
+"LBV-261","Chronic","V1","Month 6",1,6,0
+"LBV-261","Chronic","V2","Month 12",2,12,0
+"LBV-262","Chronic","V0","Baseline",0,0,0
+"LBV-262","Chronic","V1","Month 6",1,6,0
+"LBV-262","Chronic","V2","Month 12",2,12,1
+"LBV-263","Chronic","V0","Baseline",0,0,1
+"LBV-263","Chronic","V1","Month 6",1,6,0
+"LBV-263","Chronic","V2","Month 12",2,12,0
+"LBV-264","Chronic","V0","Baseline",0,0,0
+"LBV-264","Chronic","V1","Month 6",1,6,0
+"LBV-264","Chronic","V2","Month 12",2,12,0
+"LBV-265","Chronic","V0","Baseline",0,0,1
+"LBV-265","Chronic","V1","Month 6",1,6,0
+"LBV-265","Chronic","V2","Month 12",2,12,0
+"LBV-266","Chronic","V0","Baseline",0,0,0
+"LBV-266","Chronic","V1","Month 6",1,6,1
+"LBV-266","Chronic","V2","Month 12",2,12,0
+"LBV-267","Chronic","V0","Baseline",0,0,0
+"LBV-267","Chronic","V1","Month 6",1,6,1
+"LBV-267","Chronic","V2","Month 12",2,12,1
+"LBV-268","Chronic","V0","Baseline",0,0,1
+"LBV-268","Chronic","V1","Month 6",1,6,0
+"LBV-268","Chronic","V2","Month 12",2,12,1
+"LBV-269","Chronic","V0","Baseline",0,0,1
+"LBV-269","Chronic","V1","Month 6",1,6,0
+"LBV-269","Chronic","V2","Month 12",2,12,1
+"LBV-270","Chronic","V0","Baseline",0,0,0
+"LBV-270","Chronic","V1","Month 6",1,6,0
+"LBV-270","Chronic","V2","Month 12",2,12,1

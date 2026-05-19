@@ -1,0 +1,6 @@
+"DATASET","ROWS","DESCRIPTION"
+"ADSL",270,"Subject-level cohort data"
+"ADMRI",810,"Longitudinal MRI analysis data"
+"ADTTE",180,"Patient-only relapse or hospitalization time-to-event data"
+"ADAE",138,"Patient-only adverse event data"
+"ADRAND",180,"Optional appendix randomization-style pilot data"

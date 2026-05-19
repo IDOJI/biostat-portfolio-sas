@@ -1,0 +1,271 @@
+"USUBJID","GROUP","GROUPN","PSYCHOSIS","AGE","SEX","HAND","NONRIGHT","SITE","TIV","ILLDUR","MEDDUR","CPZEQ","CUM_CPZ","DOSEGRP"
+"PSY-001","Healthy control",1,0,18,"Male","Right",0,"Site B",1640.5,,,,,
+"PSY-002","Healthy control",1,0,24.9,"Female","Right",0,"Site A",1573.6,,,,,
+"PSY-003","Healthy control",1,0,34.2,"Male","Left",1,"Site C",1459.2,,,,,
+"PSY-004","Healthy control",1,0,37.9,"Male","Right",0,"Site B",1649.5,,,,,
+"PSY-005","Healthy control",1,0,29.2,"Female","Right",0,"Site C",1518.3,,,,,
+"PSY-006","Healthy control",1,0,30.7,"Male","Right",0,"Site C",1586,,,,,
+"PSY-007","Healthy control",1,0,22.9,"Male","Right",0,"Site C",1528.2,,,,,
+"PSY-008","Healthy control",1,0,24.9,"Male","Right",0,"Site C",1697.5,,,,,
+"PSY-009","Healthy control",1,0,30.6,"Male","Right",0,"Site B",1573,,,,,
+"PSY-010","Healthy control",1,0,30.4,"Female","Right",0,"Site A",1478,,,,,
+"PSY-011","Healthy control",1,0,29.8,"Female","Right",0,"Site B",1390.9,,,,,
+"PSY-012","Healthy control",1,0,35.5,"Female","Right",0,"Site A",1580.7,,,,,
+"PSY-013","Healthy control",1,0,21.2,"Male","Right",0,"Site C",1465.5,,,,,
+"PSY-014","Healthy control",1,0,41.3,"Male","Right",0,"Site C",1564.2,,,,,
+"PSY-015","Healthy control",1,0,24.1,"Male","Right",0,"Site C",1738.5,,,,,
+"PSY-016","Healthy control",1,0,43.1,"Female","Right",0,"Site A",1630.4,,,,,
+"PSY-017","Healthy control",1,0,41,"Male","Right",0,"Site C",1727.5,,,,,
+"PSY-018","Healthy control",1,0,36.7,"Female","Mixed",1,"Site C",1321.7,,,,,
+"PSY-019","Healthy control",1,0,33.9,"Male","Left",1,"Site C",1597.7,,,,,
+"PSY-020","Healthy control",1,0,31.2,"Female","Right",0,"Site A",1519.2,,,,,
+"PSY-021","Healthy control",1,0,22.8,"Female","Right",0,"Site B",1615.7,,,,,
+"PSY-022","Healthy control",1,0,18,"Male","Right",0,"Site C",1634.1,,,,,
+"PSY-023","Healthy control",1,0,25.3,"Female","Mixed",1,"Site C",1507.1,,,,,
+"PSY-024","Healthy control",1,0,32.2,"Male","Mixed",1,"Site A",1649.1,,,,,
+"PSY-025","Healthy control",1,0,26.7,"Male","Right",0,"Site A",1641.9,,,,,
+"PSY-026","Healthy control",1,0,38.3,"Female","Right",0,"Site A",1491.9,,,,,
+"PSY-027","Healthy control",1,0,36.8,"Female","Right",0,"Site C",1411.8,,,,,
+"PSY-028","Healthy control",1,0,28.2,"Female","Right",0,"Site A",1409.4,,,,,
+"PSY-029","Healthy control",1,0,18,"Female","Right",0,"Site A",1454.1,,,,,
+"PSY-030","Healthy control",1,0,43.3,"Female","Right",0,"Site B",1459.7,,,,,
+"PSY-031","Healthy control",1,0,35.8,"Male","Right",0,"Site B",1687.7,,,,,
+"PSY-032","Healthy control",1,0,22.3,"Female","Right",0,"Site B",1522.7,,,,,
+"PSY-033","Healthy control",1,0,24.9,"Female","Right",0,"Site C",1548.2,,,,,
+"PSY-034","Healthy control",1,0,38.6,"Female","Right",0,"Site B",1464.8,,,,,
+"PSY-035","Healthy control",1,0,33.5,"Female","Right",0,"Site B",1630.4,,,,,
+"PSY-036","Healthy control",1,0,35.9,"Female","Right",0,"Site B",1418.3,,,,,
+"PSY-037","Healthy control",1,0,20.7,"Male","Left",1,"Site C",1579.7,,,,,
+"PSY-038","Healthy control",1,0,29,"Female","Right",0,"Site A",1533.6,,,,,
+"PSY-039","Healthy control",1,0,35.7,"Female","Right",0,"Site B",1541.6,,,,,
+"PSY-040","Healthy control",1,0,43.2,"Male","Right",0,"Site B",1579.4,,,,,
+"PSY-041","Healthy control",1,0,44.5,"Female","Right",0,"Site A",1532.7,,,,,
+"PSY-042","Healthy control",1,0,46,"Male","Right",0,"Site C",1649.2,,,,,
+"PSY-043","Healthy control",1,0,30.5,"Female","Right",0,"Site A",1557.2,,,,,
+"PSY-044","Healthy control",1,0,31.6,"Male","Right",0,"Site A",1462.4,,,,,
+"PSY-045","Healthy control",1,0,35.5,"Male","Right",0,"Site C",1551.5,,,,,
+"PSY-046","Healthy control",1,0,40.2,"Male","Right",0,"Site C",1593,,,,,
+"PSY-047","Healthy control",1,0,31.3,"Male","Right",0,"Site A",1547.4,,,,,
+"PSY-048","Healthy control",1,0,34.3,"Female","Right",0,"Site A",1484.4,,,,,
+"PSY-049","Healthy control",1,0,29.5,"Male","Mixed",1,"Site A",1637,,,,,
+"PSY-050","Healthy control",1,0,44.2,"Female","Right",0,"Site A",1530.8,,,,,
+"PSY-051","Healthy control",1,0,33.3,"Female","Right",0,"Site A",1577,,,,,
+"PSY-052","Healthy control",1,0,29.1,"Female","Left",1,"Site C",1338.9,,,,,
+"PSY-053","Healthy control",1,0,24.7,"Female","Right",0,"Site A",1595,,,,,
+"PSY-054","Healthy control",1,0,39.1,"Male","Right",0,"Site C",1486.8,,,,,
+"PSY-055","Healthy control",1,0,32.3,"Male","Right",0,"Site C",1577.1,,,,,
+"PSY-056","Healthy control",1,0,37.2,"Male","Right",0,"Site B",1719.4,,,,,
+"PSY-057","Healthy control",1,0,31.6,"Male","Right",0,"Site C",1447.2,,,,,
+"PSY-058","Healthy control",1,0,25.8,"Female","Right",0,"Site B",1462.1,,,,,
+"PSY-059","Healthy control",1,0,29.1,"Male","Right",0,"Site A",1725,,,,,
+"PSY-060","Healthy control",1,0,31.5,"Female","Right",0,"Site B",1478.1,,,,,
+"PSY-061","Healthy control",1,0,36.3,"Male","Right",0,"Site A",1495.4,,,,,
+"PSY-062","Healthy control",1,0,35,"Male","Right",0,"Site C",1528.7,,,,,
+"PSY-063","Healthy control",1,0,33.1,"Male","Right",0,"Site C",1586.7,,,,,
+"PSY-064","Healthy control",1,0,43.4,"Female","Right",0,"Site A",1395,,,,,
+"PSY-065","Healthy control",1,0,30.3,"Male","Mixed",1,"Site B",1585.1,,,,,
+"PSY-066","Healthy control",1,0,29,"Male","Right",0,"Site B",1657.4,,,,,
+"PSY-067","Healthy control",1,0,29.6,"Male","Right",0,"Site A",1551.3,,,,,
+"PSY-068","Healthy control",1,0,44,"Female","Right",0,"Site C",1526.1,,,,,
+"PSY-069","Healthy control",1,0,33.5,"Female","Right",0,"Site C",1661.5,,,,,
+"PSY-070","Healthy control",1,0,30.8,"Female","Right",0,"Site B",1458.4,,,,,
+"PSY-071","Healthy control",1,0,42.9,"Female","Left",1,"Site C",1361.2,,,,,
+"PSY-072","Healthy control",1,0,42.3,"Male","Mixed",1,"Site C",1563.8,,,,,
+"PSY-073","Healthy control",1,0,38.5,"Female","Right",0,"Site A",1361.7,,,,,
+"PSY-074","Healthy control",1,0,27.7,"Female","Right",0,"Site C",1455.9,,,,,
+"PSY-075","Healthy control",1,0,32.5,"Male","Right",0,"Site C",1638.1,,,,,
+"PSY-076","Healthy control",1,0,27.8,"Female","Left",1,"Site C",1497.2,,,,,
+"PSY-077","Healthy control",1,0,34.5,"Male","Right",0,"Site A",1521.6,,,,,
+"PSY-078","Healthy control",1,0,30.7,"Female","Right",0,"Site A",1623.8,,,,,
+"PSY-079","Healthy control",1,0,27.9,"Female","Right",0,"Site C",1383.8,,,,,
+"PSY-080","Healthy control",1,0,39.3,"Female","Right",0,"Site A",1323.1,,,,,
+"PSY-081","Healthy control",1,0,34.8,"Male","Left",1,"Site B",1611.2,,,,,
+"PSY-082","Healthy control",1,0,29.4,"Female","Right",0,"Site C",1448.8,,,,,
+"PSY-083","Healthy control",1,0,30.1,"Female","Mixed",1,"Site B",1533.9,,,,,
+"PSY-084","Healthy control",1,0,27.7,"Female","Right",0,"Site C",1334.2,,,,,
+"PSY-085","Healthy control",1,0,27.6,"Male","Right",0,"Site A",1601.7,,,,,
+"PSY-086","Healthy control",1,0,37.3,"Female","Mixed",1,"Site A",1547.4,,,,,
+"PSY-087","Healthy control",1,0,28,"Female","Right",0,"Site A",1466.9,,,,,
+"PSY-088","Healthy control",1,0,37.6,"Female","Left",1,"Site B",1336.7,,,,,
+"PSY-089","Healthy control",1,0,34.5,"Female","Right",0,"Site C",1510.8,,,,,
+"PSY-090","Healthy control",1,0,35.7,"Female","Right",0,"Site A",1313,,,,,
+"PSY-091","First-episode psychosis",2,1,33.1,"Female","Right",0,"Site B",1547.2,1.89,1.56,262,408.7,"Low dose"
+"PSY-092","First-episode psychosis",2,1,35.3,"Female","Mixed",1,"Site B",1473.2,0.49,0.25,231,57.8,"Low dose"
+"PSY-093","First-episode psychosis",2,1,18,"Male","Mixed",1,"Site A",1489.1,1.13,0.98,220,215.6,"Low dose"
+"PSY-094","First-episode psychosis",2,1,27.4,"Male","Right",0,"Site B",1690.8,1.88,1.44,279,401.8,"Low dose"
+"PSY-095","First-episode psychosis",2,1,34.6,"Female","Right",0,"Site C",1494.9,0.89,0.62,245,151.9,"Low dose"
+"PSY-096","First-episode psychosis",2,1,39.2,"Female","Left",1,"Site B",1595.4,0.8,0.68,380,258.4,"High dose"
+"PSY-097","First-episode psychosis",2,1,35.3,"Male","Right",0,"Site B",1695.9,0.35,0.15,313,46.9,"Low dose"
+"PSY-098","First-episode psychosis",2,1,24.8,"Male","Right",0,"Site B",1508.9,0.66,0.53,407,215.7,"High dose"
+"PSY-099","First-episode psychosis",2,1,18,"Male","Right",0,"Site B",1770.6,0.76,0.6,233,139.8,"Low dose"
+"PSY-100","First-episode psychosis",2,1,18,"Female","Right",0,"Site C",1444.3,0.44,0.33,256,84.5,"Low dose"
+"PSY-101","First-episode psychosis",2,1,24.4,"Male","Right",0,"Site C",1543.4,1.35,1.17,349,408.3,"High dose"
+"PSY-102","First-episode psychosis",2,1,25.2,"Female","Right",0,"Site B",1508.1,1.13,0.61,240,146.4,"Low dose"
+"PSY-103","First-episode psychosis",2,1,23.2,"Male","Right",0,"Site A",1769.5,1.92,1.49,237,353.1,"Low dose"
+"PSY-104","First-episode psychosis",2,1,22.8,"Female","Right",0,"Site A",1447.6,0.4,0.14,168,23.5,"Low dose"
+"PSY-105","First-episode psychosis",2,1,24.4,"Female","Left",1,"Site C",1384.1,0.74,0.65,305,198.2,"Low dose"
+"PSY-106","First-episode psychosis",2,1,19.5,"Female","Right",0,"Site C",1419.5,0.67,0.61,362,220.8,"High dose"
+"PSY-107","First-episode psychosis",2,1,34.4,"Female","Left",1,"Site A",1476.3,0.8,0.31,75,23.2,"Low dose"
+"PSY-108","First-episode psychosis",2,1,19.2,"Male","Right",0,"Site C",1547.4,0.64,0.56,155,86.8,"Low dose"
+"PSY-109","First-episode psychosis",2,1,27.6,"Female","Right",0,"Site A",1515.2,1.77,0.85,124,105.4,"Low dose"
+"PSY-110","First-episode psychosis",2,1,29.9,"Male","Right",0,"Site B",1539.1,0.9,0.7,342,239.4,"Low dose"
+"PSY-111","First-episode psychosis",2,1,24.7,"Female","Right",0,"Site A",1372.2,1.29,0.97,245,237.7,"Low dose"
+"PSY-112","First-episode psychosis",2,1,33.6,"Male","Right",0,"Site A",1798.3,1.96,0.7,95,66.5,"Low dose"
+"PSY-113","First-episode psychosis",2,1,21.6,"Male","Right",0,"Site B",1667,0.63,0.43,362,155.7,"High dose"
+"PSY-114","First-episode psychosis",2,1,20.1,"Male","Mixed",1,"Site A",1540.1,1.43,0.57,241,137.4,"Low dose"
+"PSY-115","First-episode psychosis",2,1,31.5,"Female","Right",0,"Site C",1510.4,1.45,1.07,252,269.6,"Low dose"
+"PSY-116","First-episode psychosis",2,1,35.3,"Male","Right",0,"Site B",1661.1,0.45,0.16,287,45.9,"Low dose"
+"PSY-117","First-episode psychosis",2,1,30.2,"Male","Right",0,"Site C",1488.9,0.37,0.23,322,74.1,"Low dose"
+"PSY-118","First-episode psychosis",2,1,32.8,"Male","Right",0,"Site B",1618.1,1.16,0.97,92,89.2,"Low dose"
+"PSY-119","First-episode psychosis",2,1,23.8,"Female","Right",0,"Site C",1353.4,1.7,0.73,298,217.5,"Low dose"
+"PSY-120","First-episode psychosis",2,1,26.3,"Male","Right",0,"Site B",1611,0.96,0.38,319,121.2,"Low dose"
+"PSY-121","First-episode psychosis",2,1,31.9,"Male","Right",0,"Site B",1655.5,1.66,0.71,321,227.9,"Low dose"
+"PSY-122","First-episode psychosis",2,1,23.5,"Male","Left",1,"Site C",1476,0.88,0.73,451,329.2,"High dose"
+"PSY-123","First-episode psychosis",2,1,18,"Female","Right",0,"Site A",1523.6,1.85,1.73,395,683.4,"High dose"
+"PSY-124","First-episode psychosis",2,1,32.8,"Male","Mixed",1,"Site A",1686,1.81,1.54,296,455.8,"Low dose"
+"PSY-125","First-episode psychosis",2,1,25,"Female","Right",0,"Site A",1523,0.27,0.12,372,44.6,"High dose"
+"PSY-126","First-episode psychosis",2,1,31.1,"Male","Right",0,"Site A",1651.4,0.23,0.2,277,55.4,"Low dose"
+"PSY-127","First-episode psychosis",2,1,40.3,"Female","Left",1,"Site B",1363.5,1.06,0.68,274,186.3,"Low dose"
+"PSY-128","First-episode psychosis",2,1,35.2,"Male","Right",0,"Site C",1522.4,1.01,0.95,75,71.2,"Low dose"
+"PSY-129","First-episode psychosis",2,1,27.6,"Female","Right",0,"Site A",1519.4,0.41,0.14,297,41.6,"Low dose"
+"PSY-130","First-episode psychosis",2,1,34.3,"Male","Right",0,"Site A",1590.7,1.11,0.8,234,187.2,"Low dose"
+"PSY-131","First-episode psychosis",2,1,41.5,"Female","Right",0,"Site C",1510.6,0.89,0.83,378,313.7,"High dose"
+"PSY-132","First-episode psychosis",2,1,32.6,"Female","Right",0,"Site A",1405.5,0.91,0.37,397,146.9,"High dose"
+"PSY-133","First-episode psychosis",2,1,35.2,"Male","Right",0,"Site C",1585.4,0.88,0.58,319,185,"Low dose"
+"PSY-134","First-episode psychosis",2,1,32.3,"Male","Right",0,"Site C",1562.5,1.85,1.43,400,572,"High dose"
+"PSY-135","First-episode psychosis",2,1,43.6,"Female","Right",0,"Site C",1424.5,0.53,0.25,372,93,"High dose"
+"PSY-136","First-episode psychosis",2,1,33.9,"Male","Left",1,"Site B",1586.8,0.75,0.69,309,213.2,"Low dose"
+"PSY-137","First-episode psychosis",2,1,24.8,"Male","Right",0,"Site C",1597.5,0.86,0.63,287,180.8,"Low dose"
+"PSY-138","First-episode psychosis",2,1,40.4,"Male","Right",0,"Site B",1695.3,0.47,0.27,261,70.5,"Low dose"
+"PSY-139","First-episode psychosis",2,1,24.5,"Male","Right",0,"Site A",1524.4,0.52,0.34,301,102.3,"Low dose"
+"PSY-140","First-episode psychosis",2,1,36.6,"Female","Left",1,"Site C",1574,0.42,0.36,191,68.8,"Low dose"
+"PSY-141","First-episode psychosis",2,1,22.3,"Female","Right",0,"Site A",1292.2,0.4,0.37,329,121.7,"Low dose"
+"PSY-142","First-episode psychosis",2,1,38.2,"Male","Right",0,"Site B",1631.5,0.2,0.16,268,42.9,"Low dose"
+"PSY-143","First-episode psychosis",2,1,30.5,"Female","Right",0,"Site B",1506.3,0.15,0.08,246,19.7,"Low dose"
+"PSY-144","First-episode psychosis",2,1,32.1,"Male","Right",0,"Site B",1566.4,0.28,0.19,348,66.1,"High dose"
+"PSY-145","First-episode psychosis",2,1,18,"Male","Right",0,"Site B",1515.5,1.27,0.99,341,337.6,"Low dose"
+"PSY-146","First-episode psychosis",2,1,29.1,"Female","Right",0,"Site A",1567.7,1.17,0.49,194,95.1,"Low dose"
+"PSY-147","First-episode psychosis",2,1,31.2,"Male","Mixed",1,"Site B",1738.6,0.44,0.17,470,79.9,"High dose"
+"PSY-148","First-episode psychosis",2,1,23.7,"Male","Mixed",1,"Site B",1648.5,0.95,0.84,320,268.8,"Low dose"
+"PSY-149","First-episode psychosis",2,1,26.9,"Male","Right",0,"Site C",1739.9,1.12,0.9,290,261,"Low dose"
+"PSY-150","First-episode psychosis",2,1,21.3,"Female","Left",1,"Site B",1553.4,0.33,0.26,267,69.4,"Low dose"
+"PSY-151","First-episode psychosis",2,1,20.8,"Male","Right",0,"Site C",1535,1.94,1.69,284,480,"Low dose"
+"PSY-152","First-episode psychosis",2,1,26.9,"Female","Right",0,"Site A",1375,0.34,0.29,349,101.2,"High dose"
+"PSY-153","First-episode psychosis",2,1,23.2,"Male","Mixed",1,"Site C",1664.4,0.36,0.28,336,94.1,"Low dose"
+"PSY-154","First-episode psychosis",2,1,32.4,"Male","Right",0,"Site A",1476.7,1.04,0.49,316,154.8,"Low dose"
+"PSY-155","First-episode psychosis",2,1,18,"Male","Right",0,"Site C",1470.9,1.48,0.56,215,120.4,"Low dose"
+"PSY-156","First-episode psychosis",2,1,33.4,"Female","Right",0,"Site C",1539.2,1.46,1.23,324,398.5,"Low dose"
+"PSY-157","First-episode psychosis",2,1,29,"Female","Mixed",1,"Site B",1405.7,1.79,1.21,169,204.5,"Low dose"
+"PSY-158","First-episode psychosis",2,1,19.9,"Male","Right",0,"Site A",1708.3,0.71,0.46,325,149.5,"Low dose"
+"PSY-159","First-episode psychosis",2,1,30.1,"Male","Right",0,"Site B",1670.3,0.82,0.48,357,171.4,"High dose"
+"PSY-160","First-episode psychosis",2,1,40,"Female","Left",1,"Site B",1534.9,0.63,0.49,389,190.6,"High dose"
+"PSY-161","First-episode psychosis",2,1,33.2,"Male","Right",0,"Site A",1533,1.29,0.49,278,136.2,"Low dose"
+"PSY-162","First-episode psychosis",2,1,28.6,"Male","Right",0,"Site A",1501.9,1.41,1.06,226,239.6,"Low dose"
+"PSY-163","First-episode psychosis",2,1,25.6,"Female","Right",0,"Site A",1565.9,1.28,0.48,253,121.4,"Low dose"
+"PSY-164","First-episode psychosis",2,1,39.1,"Female","Right",0,"Site A",1462.3,1.43,0.78,107,83.5,"Low dose"
+"PSY-165","First-episode psychosis",2,1,31.6,"Male","Right",0,"Site C",1516.6,1.8,0.82,75,61.5,"Low dose"
+"PSY-166","First-episode psychosis",2,1,31.2,"Male","Right",0,"Site A",1465,0.36,0.15,234,35.1,"Low dose"
+"PSY-167","First-episode psychosis",2,1,27.6,"Female","Right",0,"Site A",1433.1,1.1,0.98,274,268.5,"Low dose"
+"PSY-168","First-episode psychosis",2,1,38.6,"Male","Right",0,"Site B",1451.4,0.38,0.18,326,58.7,"Low dose"
+"PSY-169","First-episode psychosis",2,1,24.7,"Female","Right",0,"Site C",1360.7,1.25,1.07,344,368.1,"Low dose"
+"PSY-170","First-episode psychosis",2,1,48.3,"Male","Right",0,"Site C",1523.6,0.95,0.59,301,177.6,"Low dose"
+"PSY-171","First-episode psychosis",2,1,32.1,"Male","Right",0,"Site B",1631.9,1.95,0.86,372,319.9,"High dose"
+"PSY-172","First-episode psychosis",2,1,26.6,"Male","Right",0,"Site C",1487.2,0.12,0.07,75,5.3,"Low dose"
+"PSY-173","First-episode psychosis",2,1,39,"Male","Left",1,"Site B",1576.2,0.61,0.5,289,144.5,"Low dose"
+"PSY-174","First-episode psychosis",2,1,23.9,"Female","Right",0,"Site B",1598,0.61,0.4,239,95.6,"Low dose"
+"PSY-175","First-episode psychosis",2,1,41.7,"Male","Right",0,"Site A",1715.2,1.51,0.66,139,91.7,"Low dose"
+"PSY-176","First-episode psychosis",2,1,42.4,"Male","Right",0,"Site B",1650.2,0.77,0.6,348,208.8,"High dose"
+"PSY-177","First-episode psychosis",2,1,18.9,"Male","Right",0,"Site B",1635,1.51,0.92,317,291.6,"Low dose"
+"PSY-178","First-episode psychosis",2,1,35.3,"Female","Left",1,"Site A",1514.5,1.53,0.84,321,269.6,"Low dose"
+"PSY-179","First-episode psychosis",2,1,37.7,"Female","Right",0,"Site C",1638.1,0.58,0.2,347,69.4,"Low dose"
+"PSY-180","First-episode psychosis",2,1,19,"Male","Right",0,"Site A",1536,0.39,0.32,209,66.9,"Low dose"
+"PSY-181","Chronic psychosis",3,1,38.5,"Female","Right",0,"Site B",1399.6,12.57,11.19,411,4599.1,"High dose"
+"PSY-182","Chronic psychosis",3,1,46.9,"Male","Right",0,"Site B",1459.8,8.87,8.57,516,4422.1,"High dose"
+"PSY-183","Chronic psychosis",3,1,44.7,"Male","Right",0,"Site A",1592.2,5.72,3.74,312,1166.9,"Low dose"
+"PSY-184","Chronic psychosis",3,1,33.8,"Male","Right",0,"Site B",1539.8,8.64,8.04,461,3706.4,"High dose"
+"PSY-185","Chronic psychosis",3,1,42.6,"Male","Mixed",1,"Site B",1618,6.36,5.35,385,2059.8,"High dose"
+"PSY-186","Chronic psychosis",3,1,31.9,"Female","Right",0,"Site C",1359.2,3.41,3.11,377,1172.5,"High dose"
+"PSY-187","Chronic psychosis",3,1,50.1,"Male","Right",0,"Site B",1462.6,10.52,9.88,677,6688.8,"High dose"
+"PSY-188","Chronic psychosis",3,1,32.5,"Male","Right",0,"Site A",1767.9,6.7,5.62,592,3327,"High dose"
+"PSY-189","Chronic psychosis",3,1,42,"Male","Mixed",1,"Site A",1734.1,6.66,6.46,416,2687.4,"High dose"
+"PSY-190","Chronic psychosis",3,1,39.6,"Female","Left",1,"Site A",1501.7,5.89,3.98,216,859.7,"Low dose"
+"PSY-191","Chronic psychosis",3,1,42.5,"Male","Right",0,"Site C",1631.1,5.89,4.35,234,1017.9,"Low dose"
+"PSY-192","Chronic psychosis",3,1,32.6,"Male","Right",0,"Site C",1520.5,15.53,14.24,497,7077.3,"High dose"
+"PSY-193","Chronic psychosis",3,1,43.8,"Male","Right",0,"Site A",1413.2,5.72,3.78,523,1976.9,"High dose"
+"PSY-194","Chronic psychosis",3,1,42.8,"Female","Right",0,"Site C",1596,8.45,7.25,563,4081.8,"High dose"
+"PSY-195","Chronic psychosis",3,1,45.5,"Male","Right",0,"Site B",1761.4,8.78,7.86,541,4252.3,"High dose"
+"PSY-196","Chronic psychosis",3,1,51.3,"Female","Right",0,"Site B",1504.8,8.39,7.42,558,4140.4,"High dose"
+"PSY-197","Chronic psychosis",3,1,36.6,"Male","Right",0,"Site A",1651.3,4.72,3.07,405,1243.3,"High dose"
+"PSY-198","Chronic psychosis",3,1,28.5,"Male","Right",0,"Site B",1505.2,9.38,8.04,678,5451.1,"High dose"
+"PSY-199","Chronic psychosis",3,1,25.2,"Female","Right",0,"Site C",1368.4,7.65,6.01,394,2367.9,"High dose"
+"PSY-200","Chronic psychosis",3,1,33.8,"Female","Right",0,"Site A",1513.9,8.54,7.28,286,2082.1,"Low dose"
+"PSY-201","Chronic psychosis",3,1,29.2,"Male","Right",0,"Site C",1665.8,4.59,2.37,536,1270.3,"High dose"
+"PSY-202","Chronic psychosis",3,1,36.9,"Female","Right",0,"Site B",1527.2,14.21,13.56,381,5166.4,"High dose"
+"PSY-203","Chronic psychosis",3,1,44.7,"Male","Right",0,"Site B",1800,13.27,12.6,690,8694,"High dose"
+"PSY-204","Chronic psychosis",3,1,30.6,"Male","Right",0,"Site C",1754.6,5.99,4.71,628,2957.9,"High dose"
+"PSY-205","Chronic psychosis",3,1,45.1,"Male","Right",0,"Site B",1725.9,7.36,6.76,386,2609.4,"High dose"
+"PSY-206","Chronic psychosis",3,1,23.3,"Female","Right",0,"Site A",1288.7,6.37,5.4,484,2613.6,"High dose"
+"PSY-207","Chronic psychosis",3,1,41.6,"Male","Right",0,"Site C",1520,6.53,5.18,276,1429.7,"Low dose"
+"PSY-208","Chronic psychosis",3,1,45.1,"Male","Right",0,"Site B",1579.8,12.85,11.24,547,6148.3,"High dose"
+"PSY-209","Chronic psychosis",3,1,48,"Male","Left",1,"Site A",1615.2,8.8,6.79,447,3035.1,"High dose"
+"PSY-210","Chronic psychosis",3,1,39.7,"Male","Right",0,"Site B",1749.3,7.33,5.97,473,2823.8,"High dose"
+"PSY-211","Chronic psychosis",3,1,29.3,"Male","Right",0,"Site A",1514.2,10.61,8.27,561,4639.5,"High dose"
+"PSY-212","Chronic psychosis",3,1,23.3,"Male","Mixed",1,"Site C",1650,6.57,5.09,658,3349.2,"High dose"
+"PSY-213","Chronic psychosis",3,1,26.1,"Male","Right",0,"Site B",1544.2,6.87,6.37,565,3599.1,"High dose"
+"PSY-214","Chronic psychosis",3,1,34,"Female","Right",0,"Site C",1462,10.17,8.7,626,5446.2,"High dose"
+"PSY-215","Chronic psychosis",3,1,41.2,"Female","Right",0,"Site B",1463.9,12.7,11.61,483,5607.6,"High dose"
+"PSY-216","Chronic psychosis",3,1,45.4,"Male","Right",0,"Site B",1464.6,5.64,3.69,312,1151.3,"Low dose"
+"PSY-217","Chronic psychosis",3,1,46.7,"Female","Right",0,"Site B",1463.1,8.45,6.2,809,5015.8,"High dose"
+"PSY-218","Chronic psychosis",3,1,39.4,"Male","Right",0,"Site B",1800,5.9,4.41,354,1561.1,"High dose"
+"PSY-219","Chronic psychosis",3,1,32.4,"Female","Right",0,"Site A",1361.3,12.62,12.01,609,7314.1,"High dose"
+"PSY-220","Chronic psychosis",3,1,28.3,"Female","Right",0,"Site C",1486.4,9.1,7.69,505,3883.5,"High dose"
+"PSY-221","Chronic psychosis",3,1,38.9,"Female","Left",1,"Site B",1348.3,10.85,10.53,296,3116.9,"Low dose"
+"PSY-222","Chronic psychosis",3,1,36.6,"Male","Right",0,"Site A",1605,8.55,7.17,537,3850.3,"High dose"
+"PSY-223","Chronic psychosis",3,1,39.1,"Male","Right",0,"Site A",1553.5,9.79,8.93,414,3697,"High dose"
+"PSY-224","Chronic psychosis",3,1,49.5,"Female","Right",0,"Site C",1421.5,6.12,5.4,229,1236.6,"Low dose"
+"PSY-225","Chronic psychosis",3,1,50.6,"Male","Right",0,"Site B",1639.7,3.29,0.86,437,375.8,"High dose"
+"PSY-226","Chronic psychosis",3,1,41,"Female","Right",0,"Site B",1600.4,6.87,5.87,391,2295.2,"High dose"
+"PSY-227","Chronic psychosis",3,1,40.9,"Male","Right",0,"Site A",1586.3,6.22,4.22,559,2359,"High dose"
+"PSY-228","Chronic psychosis",3,1,42.3,"Male","Right",0,"Site C",1544.9,5.59,4.58,582,2665.6,"High dose"
+"PSY-229","Chronic psychosis",3,1,30.9,"Female","Mixed",1,"Site C",1619.4,6.29,5.52,464,2561.3,"High dose"
+"PSY-230","Chronic psychosis",3,1,42.2,"Male","Left",1,"Site C",1570.8,11.6,10.59,331,3505.3,"Low dose"
+"PSY-231","Chronic psychosis",3,1,18,"Male","Right",0,"Site A",1459.7,5.94,5.53,430,2377.9,"High dose"
+"PSY-232","Chronic psychosis",3,1,37.8,"Female","Right",0,"Site C",1338.8,9.66,8.59,551,4733.1,"High dose"
+"PSY-233","Chronic psychosis",3,1,39.9,"Male","Right",0,"Site A",1585.1,9.14,7.99,438,3499.6,"High dose"
+"PSY-234","Chronic psychosis",3,1,33.5,"Male","Right",0,"Site C",1684.2,4.44,2.6,666,1731.6,"High dose"
+"PSY-235","Chronic psychosis",3,1,18,"Male","Right",0,"Site B",1621.9,18,17.5,431,7542.5,"High dose"
+"PSY-236","Chronic psychosis",3,1,36,"Male","Right",0,"Site C",1556.3,4.99,4.73,390,1844.7,"High dose"
+"PSY-237","Chronic psychosis",3,1,36.6,"Female","Right",0,"Site B",1561.4,14.36,13.57,460,6242.2,"High dose"
+"PSY-238","Chronic psychosis",3,1,25,"Male","Right",0,"Site C",1488.9,15.94,14.21,423,6010.8,"High dose"
+"PSY-239","Chronic psychosis",3,1,41.2,"Male","Right",0,"Site C",1685.8,5.97,5.01,443,2219.4,"High dose"
+"PSY-240","Chronic psychosis",3,1,35.5,"Female","Right",0,"Site A",1650.1,11.13,10.12,429,4341.5,"High dose"
+"PSY-241","Chronic psychosis",3,1,34,"Female","Right",0,"Site C",1525,6.12,3.69,472,1741.7,"High dose"
+"PSY-242","Chronic psychosis",3,1,33.1,"Male","Left",1,"Site C",1688.5,6.8,5.46,254,1386.8,"Low dose"
+"PSY-243","Chronic psychosis",3,1,50.6,"Male","Right",0,"Site C",1701.6,7.72,7.29,586,4271.9,"High dose"
+"PSY-244","Chronic psychosis",3,1,50.8,"Male","Right",0,"Site C",1653.2,8.9,6.44,371,2389.2,"High dose"
+"PSY-245","Chronic psychosis",3,1,39.7,"Female","Right",0,"Site B",1522.3,6.62,5.07,764,3873.5,"High dose"
+"PSY-246","Chronic psychosis",3,1,50.8,"Male","Right",0,"Site C",1643,7.7,5.71,141,805.1,"Low dose"
+"PSY-247","Chronic psychosis",3,1,44,"Female","Mixed",1,"Site B",1552.3,8.2,6.88,399,2745.1,"High dose"
+"PSY-248","Chronic psychosis",3,1,33.8,"Male","Right",0,"Site A",1696.6,7.61,7.2,271,1951.2,"Low dose"
+"PSY-249","Chronic psychosis",3,1,35.1,"Male","Right",0,"Site C",1555.8,4.34,3.45,424,1462.8,"High dose"
+"PSY-250","Chronic psychosis",3,1,34.7,"Female","Right",0,"Site B",1374.7,6.84,4.43,200,886,"Low dose"
+"PSY-251","Chronic psychosis",3,1,40.6,"Male","Right",0,"Site B",1650.1,10.98,9.57,501,4794.6,"High dose"
+"PSY-252","Chronic psychosis",3,1,34.3,"Male","Left",1,"Site C",1562.2,3.16,1,495,495,"High dose"
+"PSY-253","Chronic psychosis",3,1,27.4,"Female","Right",0,"Site A",1449.1,3.66,2.81,196,550.8,"Low dose"
+"PSY-254","Chronic psychosis",3,1,37,"Male","Right",0,"Site C",1539.9,4.74,2.46,338,831.5,"Low dose"
+"PSY-255","Chronic psychosis",3,1,41.4,"Male","Left",1,"Site C",1622.3,6.78,4.81,261,1255.4,"Low dose"
+"PSY-256","Chronic psychosis",3,1,47.1,"Male","Left",1,"Site B",1594.2,16.64,16.27,505,8216.4,"High dose"
+"PSY-257","Chronic psychosis",3,1,40.6,"Female","Right",0,"Site C",1414,6.08,5.2,333,1731.6,"Low dose"
+"PSY-258","Chronic psychosis",3,1,46.1,"Male","Right",0,"Site C",1630.1,8.62,8.33,696,5797.7,"High dose"
+"PSY-259","Chronic psychosis",3,1,29.8,"Male","Mixed",1,"Site C",1606.6,18,16.72,587,9814.6,"High dose"
+"PSY-260","Chronic psychosis",3,1,41.5,"Male","Right",0,"Site C",1618.8,5.14,4.73,518,2450.1,"High dose"
+"PSY-261","Chronic psychosis",3,1,31.4,"Male","Right",0,"Site C",1735.9,6.64,5.79,443,2565,"High dose"
+"PSY-262","Chronic psychosis",3,1,28.3,"Male","Right",0,"Site B",1702.3,5.88,4.41,351,1547.9,"High dose"
+"PSY-263","Chronic psychosis",3,1,39.3,"Male","Right",0,"Site A",1534.8,8.74,8,514,4112,"High dose"
+"PSY-264","Chronic psychosis",3,1,44,"Female","Mixed",1,"Site C",1532.8,4.49,4.02,421,1692.4,"High dose"
+"PSY-265","Chronic psychosis",3,1,31.5,"Female","Right",0,"Site B",1514.4,18,16.42,214,3513.9,"Low dose"
+"PSY-266","Chronic psychosis",3,1,31.8,"Female","Right",0,"Site B",1481,4.87,4.34,516,2239.4,"High dose"
+"PSY-267","Chronic psychosis",3,1,38.1,"Male","Right",0,"Site A",1732.2,8.73,6.23,438,2728.7,"High dose"
+"PSY-268","Chronic psychosis",3,1,30.6,"Male","Left",1,"Site C",1494.6,6.84,6.6,567,3742.2,"High dose"
+"PSY-269","Chronic psychosis",3,1,32.6,"Male","Left",1,"Site C",1587.4,12.49,11.85,330,3910.5,"Low dose"
+"PSY-270","Chronic psychosis",3,1,34.7,"Female","Right",0,"Site A",1323.5,9.59,8.07,493,3978.5,"High dose"

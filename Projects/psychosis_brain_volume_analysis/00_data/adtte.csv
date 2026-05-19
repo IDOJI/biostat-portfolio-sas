@@ -1,0 +1,181 @@
+"USUBJID","TIME","CNSR","EVENT","EVENTDESC","GROUP","AGE","SEX","HAND","NONRIGHT","ILLDUR","MEDDUR","CPZEQ","DOSEGRP","HIPPO_TOT"
+"PSY-091",6.93,0,1,"Relapse or hospitalization","First-episode psychosis",33.1,"Female","Right",0,1.89,1.56,262,"Low dose",7112.9
+"PSY-092",0.72,0,1,"Relapse or hospitalization","First-episode psychosis",35.3,"Female","Mixed",1,0.49,0.25,231,"Low dose",6987.1
+"PSY-093",12,1,0,"Censored","First-episode psychosis",18,"Male","Mixed",1,1.13,0.98,220,"Low dose",7442.1
+"PSY-094",12,1,0,"Censored","First-episode psychosis",27.4,"Male","Right",0,1.88,1.44,279,"Low dose",7651
+"PSY-095",12,1,0,"Censored","First-episode psychosis",34.6,"Female","Right",0,0.89,0.62,245,"Low dose",7353.6
+"PSY-096",12,1,0,"Censored","First-episode psychosis",39.2,"Female","Left",1,0.8,0.68,380,"High dose",7713.1
+"PSY-097",12,1,0,"Censored","First-episode psychosis",35.3,"Male","Right",0,0.35,0.15,313,"Low dose",7896.9
+"PSY-098",5.36,0,1,"Relapse or hospitalization","First-episode psychosis",24.8,"Male","Right",0,0.66,0.53,407,"High dose",7417.2
+"PSY-099",12,1,0,"Censored","First-episode psychosis",18,"Male","Right",0,0.76,0.6,233,"Low dose",7877.9
+"PSY-100",12,1,0,"Censored","First-episode psychosis",18,"Female","Right",0,0.44,0.33,256,"Low dose",7882.7
+"PSY-101",0.84,0,1,"Relapse or hospitalization","First-episode psychosis",24.4,"Male","Right",0,1.35,1.17,349,"High dose",7419.8
+"PSY-102",7.42,0,1,"Relapse or hospitalization","First-episode psychosis",25.2,"Female","Right",0,1.13,0.61,240,"Low dose",7317.3
+"PSY-103",4.99,0,1,"Relapse or hospitalization","First-episode psychosis",23.2,"Male","Right",0,1.92,1.49,237,"Low dose",7681.6
+"PSY-104",12,1,0,"Censored","First-episode psychosis",22.8,"Female","Right",0,0.4,0.14,168,"Low dose",7143.5
+"PSY-105",1.77,0,1,"Relapse or hospitalization","First-episode psychosis",24.4,"Female","Left",1,0.74,0.65,305,"Low dose",7265.5
+"PSY-106",12,1,0,"Censored","First-episode psychosis",19.5,"Female","Right",0,0.67,0.61,362,"High dose",7483.3
+"PSY-107",12,1,0,"Censored","First-episode psychosis",34.4,"Female","Left",1,0.8,0.31,75,"Low dose",7317.7
+"PSY-108",12,1,0,"Censored","First-episode psychosis",19.2,"Male","Right",0,0.64,0.56,155,"Low dose",7744.8
+"PSY-109",12,1,0,"Censored","First-episode psychosis",27.6,"Female","Right",0,1.77,0.85,124,"Low dose",7447.7
+"PSY-110",12,1,0,"Censored","First-episode psychosis",29.9,"Male","Right",0,0.9,0.7,342,"Low dose",7292.5
+"PSY-111",11.15,0,1,"Relapse or hospitalization","First-episode psychosis",24.7,"Female","Right",0,1.29,0.97,245,"Low dose",6839.1
+"PSY-112",12,1,0,"Censored","First-episode psychosis",33.6,"Male","Right",0,1.96,0.7,95,"Low dose",7555.7
+"PSY-113",12,1,0,"Censored","First-episode psychosis",21.6,"Male","Right",0,0.63,0.43,362,"High dose",7621
+"PSY-114",12,1,0,"Censored","First-episode psychosis",20.1,"Male","Mixed",1,1.43,0.57,241,"Low dose",7395.8
+"PSY-115",12,1,0,"Censored","First-episode psychosis",31.5,"Female","Right",0,1.45,1.07,252,"Low dose",7331.6
+"PSY-116",12,1,0,"Censored","First-episode psychosis",35.3,"Male","Right",0,0.45,0.16,287,"Low dose",7385.4
+"PSY-117",4.15,0,1,"Relapse or hospitalization","First-episode psychosis",30.2,"Male","Right",0,0.37,0.23,322,"Low dose",7065.9
+"PSY-118",12,1,0,"Censored","First-episode psychosis",32.8,"Male","Right",0,1.16,0.97,92,"Low dose",7498.3
+"PSY-119",6.27,0,1,"Relapse or hospitalization","First-episode psychosis",23.8,"Female","Right",0,1.7,0.73,298,"Low dose",7146.7
+"PSY-120",12,1,0,"Censored","First-episode psychosis",26.3,"Male","Right",0,0.96,0.38,319,"Low dose",7416.1
+"PSY-121",12,1,0,"Censored","First-episode psychosis",31.9,"Male","Right",0,1.66,0.71,321,"Low dose",7398.7
+"PSY-122",2.21,0,1,"Relapse or hospitalization","First-episode psychosis",23.5,"Male","Left",1,0.88,0.73,451,"High dose",7028.1
+"PSY-123",1.78,0,1,"Relapse or hospitalization","First-episode psychosis",18,"Female","Right",0,1.85,1.73,395,"High dose",7315.2
+"PSY-124",6.88,0,1,"Relapse or hospitalization","First-episode psychosis",32.8,"Male","Mixed",1,1.81,1.54,296,"Low dose",7777.1
+"PSY-125",12,1,0,"Censored","First-episode psychosis",25,"Female","Right",0,0.27,0.12,372,"High dose",7364.1
+"PSY-126",12,1,0,"Censored","First-episode psychosis",31.1,"Male","Right",0,0.23,0.2,277,"Low dose",7429.4
+"PSY-127",12,1,0,"Censored","First-episode psychosis",40.3,"Female","Left",1,1.06,0.68,274,"Low dose",6983.8
+"PSY-128",3.79,0,1,"Relapse or hospitalization","First-episode psychosis",35.2,"Male","Right",0,1.01,0.95,75,"Low dose",7522.9
+"PSY-129",7.29,0,1,"Relapse or hospitalization","First-episode psychosis",27.6,"Female","Right",0,0.41,0.14,297,"Low dose",7635.3
+"PSY-130",3.19,0,1,"Relapse or hospitalization","First-episode psychosis",34.3,"Male","Right",0,1.11,0.8,234,"Low dose",7549.9
+"PSY-131",4.91,0,1,"Relapse or hospitalization","First-episode psychosis",41.5,"Female","Right",0,0.89,0.83,378,"High dose",7443.6
+"PSY-132",12,1,0,"Censored","First-episode psychosis",32.6,"Female","Right",0,0.91,0.37,397,"High dose",6898.2
+"PSY-133",9.11,0,1,"Relapse or hospitalization","First-episode psychosis",35.2,"Male","Right",0,0.88,0.58,319,"Low dose",7586.1
+"PSY-134",0.1,0,1,"Relapse or hospitalization","First-episode psychosis",32.3,"Male","Right",0,1.85,1.43,400,"High dose",7724.5
+"PSY-135",12,1,0,"Censored","First-episode psychosis",43.6,"Female","Right",0,0.53,0.25,372,"High dose",7384.5
+"PSY-136",12,1,0,"Censored","First-episode psychosis",33.9,"Male","Left",1,0.75,0.69,309,"Low dose",7647.8
+"PSY-137",1.18,0,1,"Relapse or hospitalization","First-episode psychosis",24.8,"Male","Right",0,0.86,0.63,287,"Low dose",7378.7
+"PSY-138",4.83,0,1,"Relapse or hospitalization","First-episode psychosis",40.4,"Male","Right",0,0.47,0.27,261,"Low dose",7789.3
+"PSY-139",6.71,0,1,"Relapse or hospitalization","First-episode psychosis",24.5,"Male","Right",0,0.52,0.34,301,"Low dose",7535
+"PSY-140",12,1,0,"Censored","First-episode psychosis",36.6,"Female","Left",1,0.42,0.36,191,"Low dose",7657.6
+"PSY-141",1.24,0,1,"Relapse or hospitalization","First-episode psychosis",22.3,"Female","Right",0,0.4,0.37,329,"Low dose",7102.7
+"PSY-142",12,1,0,"Censored","First-episode psychosis",38.2,"Male","Right",0,0.2,0.16,268,"Low dose",7601.3
+"PSY-143",12,1,0,"Censored","First-episode psychosis",30.5,"Female","Right",0,0.15,0.08,246,"Low dose",7485.3
+"PSY-144",12,1,0,"Censored","First-episode psychosis",32.1,"Male","Right",0,0.28,0.19,348,"High dose",7159.1
+"PSY-145",1.95,0,1,"Relapse or hospitalization","First-episode psychosis",18,"Male","Right",0,1.27,0.99,341,"Low dose",7111.3
+"PSY-146",12,1,0,"Censored","First-episode psychosis",29.1,"Female","Right",0,1.17,0.49,194,"Low dose",7396.1
+"PSY-147",12,1,0,"Censored","First-episode psychosis",31.2,"Male","Mixed",1,0.44,0.17,470,"High dose",7463.7
+"PSY-148",12,1,0,"Censored","First-episode psychosis",23.7,"Male","Mixed",1,0.95,0.84,320,"Low dose",7855
+"PSY-149",12,1,0,"Censored","First-episode psychosis",26.9,"Male","Right",0,1.12,0.9,290,"Low dose",7592.5
+"PSY-150",6.52,0,1,"Relapse or hospitalization","First-episode psychosis",21.3,"Female","Left",1,0.33,0.26,267,"Low dose",7593.5
+"PSY-151",12,1,0,"Censored","First-episode psychosis",20.8,"Male","Right",0,1.94,1.69,284,"Low dose",6986.7
+"PSY-152",12,1,0,"Censored","First-episode psychosis",26.9,"Female","Right",0,0.34,0.29,349,"High dose",6972.4
+"PSY-153",12,1,0,"Censored","First-episode psychosis",23.2,"Male","Mixed",1,0.36,0.28,336,"Low dose",7740.2
+"PSY-154",9.83,0,1,"Relapse or hospitalization","First-episode psychosis",32.4,"Male","Right",0,1.04,0.49,316,"Low dose",7450.9
+"PSY-155",12,1,0,"Censored","First-episode psychosis",18,"Male","Right",0,1.48,0.56,215,"Low dose",7396.1
+"PSY-156",12,1,0,"Censored","First-episode psychosis",33.4,"Female","Right",0,1.46,1.23,324,"Low dose",7652.4
+"PSY-157",12,1,0,"Censored","First-episode psychosis",29,"Female","Mixed",1,1.79,1.21,169,"Low dose",7176.9
+"PSY-158",12,1,0,"Censored","First-episode psychosis",19.9,"Male","Right",0,0.71,0.46,325,"Low dose",7744.6
+"PSY-159",12,1,0,"Censored","First-episode psychosis",30.1,"Male","Right",0,0.82,0.48,357,"High dose",7821
+"PSY-160",0.55,0,1,"Relapse or hospitalization","First-episode psychosis",40,"Female","Left",1,0.63,0.49,389,"High dose",7124
+"PSY-161",12,1,0,"Censored","First-episode psychosis",33.2,"Male","Right",0,1.29,0.49,278,"Low dose",7491.7
+"PSY-162",7.12,0,1,"Relapse or hospitalization","First-episode psychosis",28.6,"Male","Right",0,1.41,1.06,226,"Low dose",7358.5
+"PSY-163",7.11,0,1,"Relapse or hospitalization","First-episode psychosis",25.6,"Female","Right",0,1.28,0.48,253,"Low dose",7630.8
+"PSY-164",2.28,0,1,"Relapse or hospitalization","First-episode psychosis",39.1,"Female","Right",0,1.43,0.78,107,"Low dose",7066.6
+"PSY-165",5.81,0,1,"Relapse or hospitalization","First-episode psychosis",31.6,"Male","Right",0,1.8,0.82,75,"Low dose",7587.6
+"PSY-166",12,1,0,"Censored","First-episode psychosis",31.2,"Male","Right",0,0.36,0.15,234,"Low dose",7371.8
+"PSY-167",12,1,0,"Censored","First-episode psychosis",27.6,"Female","Right",0,1.1,0.98,274,"Low dose",7493.5
+"PSY-168",3.36,0,1,"Relapse or hospitalization","First-episode psychosis",38.6,"Male","Right",0,0.38,0.18,326,"Low dose",7008
+"PSY-169",11.15,0,1,"Relapse or hospitalization","First-episode psychosis",24.7,"Female","Right",0,1.25,1.07,344,"Low dose",7150.7
+"PSY-170",12,1,0,"Censored","First-episode psychosis",48.3,"Male","Right",0,0.95,0.59,301,"Low dose",7408.7
+"PSY-171",12,1,0,"Censored","First-episode psychosis",32.1,"Male","Right",0,1.95,0.86,372,"High dose",7438.2
+"PSY-172",0.3,0,1,"Relapse or hospitalization","First-episode psychosis",26.6,"Male","Right",0,0.12,0.07,75,"Low dose",7311.5
+"PSY-173",12,1,0,"Censored","First-episode psychosis",39,"Male","Left",1,0.61,0.5,289,"Low dose",7525.2
+"PSY-174",0.92,0,1,"Relapse or hospitalization","First-episode psychosis",23.9,"Female","Right",0,0.61,0.4,239,"Low dose",7256.7
+"PSY-175",12,1,0,"Censored","First-episode psychosis",41.7,"Male","Right",0,1.51,0.66,139,"Low dose",7601.6
+"PSY-176",12,1,0,"Censored","First-episode psychosis",42.4,"Male","Right",0,0.77,0.6,348,"High dose",7417.9
+"PSY-177",12,1,0,"Censored","First-episode psychosis",18.9,"Male","Right",0,1.51,0.92,317,"Low dose",7495.3
+"PSY-178",2.79,0,1,"Relapse or hospitalization","First-episode psychosis",35.3,"Female","Left",1,1.53,0.84,321,"Low dose",7256.8
+"PSY-179",0.17,0,1,"Relapse or hospitalization","First-episode psychosis",37.7,"Female","Right",0,0.58,0.2,347,"Low dose",7583.1
+"PSY-180",12,1,0,"Censored","First-episode psychosis",19,"Male","Right",0,0.39,0.32,209,"Low dose",7631.5
+"PSY-181",8.98,0,1,"Relapse or hospitalization","Chronic psychosis",38.5,"Female","Right",0,12.57,11.19,411,"High dose",6539.8
+"PSY-182",12,1,0,"Censored","Chronic psychosis",46.9,"Male","Right",0,8.87,8.57,516,"High dose",6761.8
+"PSY-183",2.32,0,1,"Relapse or hospitalization","Chronic psychosis",44.7,"Male","Right",0,5.72,3.74,312,"Low dose",7260.3
+"PSY-184",3.98,0,1,"Relapse or hospitalization","Chronic psychosis",33.8,"Male","Right",0,8.64,8.04,461,"High dose",7098.2
+"PSY-185",1.67,0,1,"Relapse or hospitalization","Chronic psychosis",42.6,"Male","Mixed",1,6.36,5.35,385,"High dose",7475.6
+"PSY-186",0.98,0,1,"Relapse or hospitalization","Chronic psychosis",31.9,"Female","Right",0,3.41,3.11,377,"High dose",6556
+"PSY-187",0.62,0,1,"Relapse or hospitalization","Chronic psychosis",50.1,"Male","Right",0,10.52,9.88,677,"High dose",6952.3
+"PSY-188",12,1,0,"Censored","Chronic psychosis",32.5,"Male","Right",0,6.7,5.62,592,"High dose",7572.6
+"PSY-189",6.71,0,1,"Relapse or hospitalization","Chronic psychosis",42,"Male","Mixed",1,6.66,6.46,416,"High dose",6973.6
+"PSY-190",4.04,0,1,"Relapse or hospitalization","Chronic psychosis",39.6,"Female","Left",1,5.89,3.98,216,"Low dose",6773.1
+"PSY-191",12,1,0,"Censored","Chronic psychosis",42.5,"Male","Right",0,5.89,4.35,234,"Low dose",7233.7
+"PSY-192",5.57,0,1,"Relapse or hospitalization","Chronic psychosis",32.6,"Male","Right",0,15.53,14.24,497,"High dose",7384.7
+"PSY-193",6.62,0,1,"Relapse or hospitalization","Chronic psychosis",43.8,"Male","Right",0,5.72,3.78,523,"High dose",6847.5
+"PSY-194",3.51,0,1,"Relapse or hospitalization","Chronic psychosis",42.8,"Female","Right",0,8.45,7.25,563,"High dose",7248.4
+"PSY-195",2.83,0,1,"Relapse or hospitalization","Chronic psychosis",45.5,"Male","Right",0,8.78,7.86,541,"High dose",7511
+"PSY-196",11.71,0,1,"Relapse or hospitalization","Chronic psychosis",51.3,"Female","Right",0,8.39,7.42,558,"High dose",6442.6
+"PSY-197",0.52,0,1,"Relapse or hospitalization","Chronic psychosis",36.6,"Male","Right",0,4.72,3.07,405,"High dose",7052.2
+"PSY-198",3.12,0,1,"Relapse or hospitalization","Chronic psychosis",28.5,"Male","Right",0,9.38,8.04,678,"High dose",6549.3
+"PSY-199",0.07,0,1,"Relapse or hospitalization","Chronic psychosis",25.2,"Female","Right",0,7.65,6.01,394,"High dose",6607.3
+"PSY-200",12,1,0,"Censored","Chronic psychosis",33.8,"Female","Right",0,8.54,7.28,286,"Low dose",6909.2
+"PSY-201",12,1,0,"Censored","Chronic psychosis",29.2,"Male","Right",0,4.59,2.37,536,"High dose",7319.1
+"PSY-202",0.41,0,1,"Relapse or hospitalization","Chronic psychosis",36.9,"Female","Right",0,14.21,13.56,381,"High dose",7137.8
+"PSY-203",4.03,0,1,"Relapse or hospitalization","Chronic psychosis",44.7,"Male","Right",0,13.27,12.6,690,"High dose",7712.6
+"PSY-204",12,1,0,"Censored","Chronic psychosis",30.6,"Male","Right",0,5.99,4.71,628,"High dose",7683.6
+"PSY-205",3.99,0,1,"Relapse or hospitalization","Chronic psychosis",45.1,"Male","Right",0,7.36,6.76,386,"High dose",7272
+"PSY-206",1.87,0,1,"Relapse or hospitalization","Chronic psychosis",23.3,"Female","Right",0,6.37,5.4,484,"High dose",6931.8
+"PSY-207",3.23,0,1,"Relapse or hospitalization","Chronic psychosis",41.6,"Male","Right",0,6.53,5.18,276,"Low dose",6915.4
+"PSY-208",6.11,0,1,"Relapse or hospitalization","Chronic psychosis",45.1,"Male","Right",0,12.85,11.24,547,"High dose",7190.9
+"PSY-209",4.15,0,1,"Relapse or hospitalization","Chronic psychosis",48,"Male","Left",1,8.8,6.79,447,"High dose",6967.1
+"PSY-210",1.46,0,1,"Relapse or hospitalization","Chronic psychosis",39.7,"Male","Right",0,7.33,5.97,473,"High dose",7511.8
+"PSY-211",2.62,0,1,"Relapse or hospitalization","Chronic psychosis",29.3,"Male","Right",0,10.61,8.27,561,"High dose",6811.8
+"PSY-212",9.14,0,1,"Relapse or hospitalization","Chronic psychosis",23.3,"Male","Mixed",1,6.57,5.09,658,"High dose",7499.6
+"PSY-213",12,1,0,"Censored","Chronic psychosis",26.1,"Male","Right",0,6.87,6.37,565,"High dose",7124.6
+"PSY-214",0.88,0,1,"Relapse or hospitalization","Chronic psychosis",34,"Female","Right",0,10.17,8.7,626,"High dose",6829.4
+"PSY-215",7.95,0,1,"Relapse or hospitalization","Chronic psychosis",41.2,"Female","Right",0,12.7,11.61,483,"High dose",6617.5
+"PSY-216",4.11,0,1,"Relapse or hospitalization","Chronic psychosis",45.4,"Male","Right",0,5.64,3.69,312,"Low dose",7153.8
+"PSY-217",12,1,0,"Censored","Chronic psychosis",46.7,"Female","Right",0,8.45,6.2,809,"High dose",6829.3
+"PSY-218",10.06,0,1,"Relapse or hospitalization","Chronic psychosis",39.4,"Male","Right",0,5.9,4.41,354,"High dose",7477.6
+"PSY-219",0.02,0,1,"Relapse or hospitalization","Chronic psychosis",32.4,"Female","Right",0,12.62,12.01,609,"High dose",6578.8
+"PSY-220",4.73,0,1,"Relapse or hospitalization","Chronic psychosis",28.3,"Female","Right",0,9.1,7.69,505,"High dose",7041.8
+"PSY-221",3.14,0,1,"Relapse or hospitalization","Chronic psychosis",38.9,"Female","Left",1,10.85,10.53,296,"Low dose",6407.4
+"PSY-222",0.53,0,1,"Relapse or hospitalization","Chronic psychosis",36.6,"Male","Right",0,8.55,7.17,537,"High dose",7148.2
+"PSY-223",4.73,0,1,"Relapse or hospitalization","Chronic psychosis",39.1,"Male","Right",0,9.79,8.93,414,"High dose",7209.9
+"PSY-224",12,1,0,"Censored","Chronic psychosis",49.5,"Female","Right",0,6.12,5.4,229,"Low dose",6568.2
+"PSY-225",12,1,0,"Censored","Chronic psychosis",50.6,"Male","Right",0,3.29,0.86,437,"High dose",7649.2
+"PSY-226",0.03,0,1,"Relapse or hospitalization","Chronic psychosis",41,"Female","Right",0,6.87,5.87,391,"High dose",6820.8
+"PSY-227",9.14,0,1,"Relapse or hospitalization","Chronic psychosis",40.9,"Male","Right",0,6.22,4.22,559,"High dose",7173.5
+"PSY-228",0.86,0,1,"Relapse or hospitalization","Chronic psychosis",42.3,"Male","Right",0,5.59,4.58,582,"High dose",6955.3
+"PSY-229",12,1,0,"Censored","Chronic psychosis",30.9,"Female","Mixed",1,6.29,5.52,464,"High dose",7302.5
+"PSY-230",12,1,0,"Censored","Chronic psychosis",42.2,"Male","Left",1,11.6,10.59,331,"Low dose",7319.3
+"PSY-231",1.26,0,1,"Relapse or hospitalization","Chronic psychosis",18,"Male","Right",0,5.94,5.53,430,"High dose",6930.7
+"PSY-232",12,1,0,"Censored","Chronic psychosis",37.8,"Female","Right",0,9.66,8.59,551,"High dose",6649.1
+"PSY-233",4.25,0,1,"Relapse or hospitalization","Chronic psychosis",39.9,"Male","Right",0,9.14,7.99,438,"High dose",7189.5
+"PSY-234",12,1,0,"Censored","Chronic psychosis",33.5,"Male","Right",0,4.44,2.6,666,"High dose",7386.2
+"PSY-235",0.66,0,1,"Relapse or hospitalization","Chronic psychosis",18,"Male","Right",0,18,17.5,431,"High dose",6592.1
+"PSY-236",11.17,0,1,"Relapse or hospitalization","Chronic psychosis",36,"Male","Right",0,4.99,4.73,390,"High dose",7203.8
+"PSY-237",2.13,0,1,"Relapse or hospitalization","Chronic psychosis",36.6,"Female","Right",0,14.36,13.57,460,"High dose",6905.6
+"PSY-238",3.51,0,1,"Relapse or hospitalization","Chronic psychosis",25,"Male","Right",0,15.94,14.21,423,"High dose",7024.4
+"PSY-239",2.47,0,1,"Relapse or hospitalization","Chronic psychosis",41.2,"Male","Right",0,5.97,5.01,443,"High dose",7395.2
+"PSY-240",0.73,0,1,"Relapse or hospitalization","Chronic psychosis",35.5,"Female","Right",0,11.13,10.12,429,"High dose",7067.5
+"PSY-241",5.04,0,1,"Relapse or hospitalization","Chronic psychosis",34,"Female","Right",0,6.12,3.69,472,"High dose",6816.9
+"PSY-242",12,1,0,"Censored","Chronic psychosis",33.1,"Male","Left",1,6.8,5.46,254,"Low dose",7575.6
+"PSY-243",12,1,0,"Censored","Chronic psychosis",50.6,"Male","Right",0,7.72,7.29,586,"High dose",7339.2
+"PSY-244",0.45,0,1,"Relapse or hospitalization","Chronic psychosis",50.8,"Male","Right",0,8.9,6.44,371,"High dose",7386.4
+"PSY-245",7.73,0,1,"Relapse or hospitalization","Chronic psychosis",39.7,"Female","Right",0,6.62,5.07,764,"High dose",6811.6
+"PSY-246",10.19,0,1,"Relapse or hospitalization","Chronic psychosis",50.8,"Male","Right",0,7.7,5.71,141,"Low dose",7145.9
+"PSY-247",1.47,0,1,"Relapse or hospitalization","Chronic psychosis",44,"Female","Mixed",1,8.2,6.88,399,"High dose",6920.6
+"PSY-248",5.48,0,1,"Relapse or hospitalization","Chronic psychosis",33.8,"Male","Right",0,7.61,7.2,271,"Low dose",7255.6
+"PSY-249",3.24,0,1,"Relapse or hospitalization","Chronic psychosis",35.1,"Male","Right",0,4.34,3.45,424,"High dose",7562.4
+"PSY-250",12,1,0,"Censored","Chronic psychosis",34.7,"Female","Right",0,6.84,4.43,200,"Low dose",6983.8
+"PSY-251",10.96,0,1,"Relapse or hospitalization","Chronic psychosis",40.6,"Male","Right",0,10.98,9.57,501,"High dose",7372.2
+"PSY-252",8.63,0,1,"Relapse or hospitalization","Chronic psychosis",34.3,"Male","Left",1,3.16,1,495,"High dose",7159.8
+"PSY-253",1.82,0,1,"Relapse or hospitalization","Chronic psychosis",27.4,"Female","Right",0,3.66,2.81,196,"Low dose",7107.6
+"PSY-254",4.8,0,1,"Relapse or hospitalization","Chronic psychosis",37,"Male","Right",0,4.74,2.46,338,"Low dose",7614.9
+"PSY-255",9.77,0,1,"Relapse or hospitalization","Chronic psychosis",41.4,"Male","Left",1,6.78,4.81,261,"Low dose",7666.4
+"PSY-256",6.13,0,1,"Relapse or hospitalization","Chronic psychosis",47.1,"Male","Left",1,16.64,16.27,505,"High dose",6997.3
+"PSY-257",12,1,0,"Censored","Chronic psychosis",40.6,"Female","Right",0,6.08,5.2,333,"Low dose",6879.4
+"PSY-258",12,1,0,"Censored","Chronic psychosis",46.1,"Male","Right",0,8.62,8.33,696,"High dose",7517.4
+"PSY-259",5.23,0,1,"Relapse or hospitalization","Chronic psychosis",29.8,"Male","Mixed",1,18,16.72,587,"High dose",6754.2
+"PSY-260",0.45,0,1,"Relapse or hospitalization","Chronic psychosis",41.5,"Male","Right",0,5.14,4.73,518,"High dose",7138.3
+"PSY-261",12,1,0,"Censored","Chronic psychosis",31.4,"Male","Right",0,6.64,5.79,443,"High dose",7468.1
+"PSY-262",9.14,0,1,"Relapse or hospitalization","Chronic psychosis",28.3,"Male","Right",0,5.88,4.41,351,"High dose",7579.2
+"PSY-263",12,1,0,"Censored","Chronic psychosis",39.3,"Male","Right",0,8.74,8,514,"High dose",7040.5
+"PSY-264",1.08,0,1,"Relapse or hospitalization","Chronic psychosis",44,"Female","Mixed",1,4.49,4.02,421,"High dose",6856
+"PSY-265",0.96,0,1,"Relapse or hospitalization","Chronic psychosis",31.5,"Female","Right",0,18,16.42,214,"Low dose",6706.1
+"PSY-266",6.85,0,1,"Relapse or hospitalization","Chronic psychosis",31.8,"Female","Right",0,4.87,4.34,516,"High dose",7219.3
+"PSY-267",12,1,0,"Censored","Chronic psychosis",38.1,"Male","Right",0,8.73,6.23,438,"High dose",7448.5
+"PSY-268",3.94,0,1,"Relapse or hospitalization","Chronic psychosis",30.6,"Male","Left",1,6.84,6.6,567,"High dose",7233.7
+"PSY-269",4.44,0,1,"Relapse or hospitalization","Chronic psychosis",32.6,"Male","Left",1,12.49,11.85,330,"Low dose",7157.4
+"PSY-270",7.68,0,1,"Relapse or hospitalization","Chronic psychosis",34.7,"Female","Right",0,9.59,8.07,493,"High dose",6777.9
