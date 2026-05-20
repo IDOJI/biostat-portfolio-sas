@@ -75,7 +75,3 @@ go to `00_data/00_derived`, exported results go to `02_results`, and saved logs
 go to `03_logs`.
 
 See `docs/sas_ondemand_guide.md` for the detailed run pattern.
-
-## Notes
-
-Avoid committing private, identifiable, or restricted clinical data. Use synthetic data or public datasets when possible.

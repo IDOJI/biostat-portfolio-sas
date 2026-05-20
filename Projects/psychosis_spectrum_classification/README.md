@@ -94,4 +94,3 @@ Analysis coverage:
   import/merge/reporting, ODS output, macro-driven reusable code,
   `PROC LOGISTIC`, `PROC GENMOD` logit thinking, and validation-style ROC
   summaries.
-- All data are synthetic and non-identifying.

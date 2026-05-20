@@ -1,6 +1,6 @@
 # Data README
 
-This folder contains synthetic, non-identifying data for the psychosis brain volume SAS portfolio project.
+This folder contains data for the psychosis brain volume SAS portfolio project.
 
 ## Files
 
@@ -16,4 +16,3 @@ This folder contains synthetic, non-identifying data for the psychosis brain vol
 ## Key Design Choice
 
 Medication variables are missing for healthy controls. They are intentionally not coded as zero because healthy controls are not untreated psychosis patients.
-

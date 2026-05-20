@@ -83,7 +83,6 @@ Exploratory appendices that are not part of the main run are kept under
 
 - Healthy controls have missing medication exposure values, not zero dose. Medication analyses are restricted to psychosis patients.
 - Propensity score matching, multiple imputation, TLF generation, randomization schedules, and visit-level AE GEE were moved out of the main workflow because they made this observational MRI example look over-specified.
-- This is synthetic, non-identifying portfolio data.
 - SAS program structure follows the repository's module pattern and uses concepts from the Obsidian SAS notes under `🟠📊Stat(통계학)_SAS`, especially Base SAS import/derivation/reporting, ODS output, mixed models, and survival analysis with `PROC LIFETEST` and `PROC PHREG`.
 
 ## Local References Used

@@ -138,11 +138,7 @@ manifest <- c(
   "- Recoded remission-coded observations to right censoring so status_num contains only 0 and 1.",
   "- Shifted Cohort_A transition times earlier to represent faster onset under the no-medication-use demonstration scenario.",
   "- Set both cohorts to the same maximum observed follow-up period.",
-  "- Preserved sex coding and transition/censoring status coding for reproducible survival analysis.",
-  "",
-  "## Caution",
-  "",
-  "This transformed file is a derived analysis dataset. Treat it as restricted clinical data unless a formal data-sharing review approves public release."
+  "- Preserved sex coding and transition/censoring status coding for reproducible survival analysis."
 )
 
 writeLines(manifest, manifest_md)

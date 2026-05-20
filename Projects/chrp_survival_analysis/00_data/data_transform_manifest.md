@@ -20,7 +20,3 @@ Generated: 2026-05-12 18:27:23 KST
 - Shifted Cohort_A transition times earlier to represent faster onset under the no-medication-use demonstration scenario.
 - Set both cohorts to the same maximum observed follow-up period.
 - Preserved sex coding and transition/censoring status coding for reproducible survival analysis.
-
-## Caution
-
-This transformed file is a derived analysis dataset. Treat it as restricted clinical data unless a formal data-sharing review approves public release.
